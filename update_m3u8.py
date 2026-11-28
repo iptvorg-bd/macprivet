@@ -2,7 +2,7 @@ from pathlib import Path
 from urllib.parse import parse_qsl, urlencode, urlsplit, urlunsplit
 
 # এখানে নতুন লিংক (base URL) এবং নতুন MAC অ্যাড্রেস দিন
-NEW_BASE_URL = "http://main.light-ott.net"
+NEW_BASE_URL = "http://main.light-ott.net/play/live.php?mac={MAC_ADDRESS}&stream={{}}&extension=m3u8"
 NEW_MAC = "00:1A:79:1D:12:35"
 
 ROOT_DIR = Path(".")
