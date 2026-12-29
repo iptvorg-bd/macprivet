@@ -1,7 +1,7 @@
 const fs = require("fs");
 const https = require("https");
 
-const BASE_URL = "https://static.jagobd.com.bd/";
+const BASE_URL = "https://a.nel.cloudflare.com/report/v4";
 const USER_AGENT = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36";
 const REFERER = "https://static.jagobd.com.bd/";
 
