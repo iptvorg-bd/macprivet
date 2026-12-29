@@ -1,38 +1,212 @@
-name: Ayna OTT Playlist Generator
+name: Update JagoBD Playlist
 
 on:
-  push:
-    branches:
-      - main
+  # প্রতি ১৫ মিনিট পর পর স্বয়ংক্রিয়ভাবে রান হবে
   schedule:
-    - cron: '0 */6 * * *'
+    - cron: "*/15 * * * *"
+
+  # গিটহাব ড্যাশবোর্ড থেকে যে কোনো সময় ম্যানুয়ালি রান করার অপশন
   workflow_dispatch:
+
+permissions:
+  contents: write
 
 jobs:
   build-playlist:
     runs-on: ubuntu-latest
-    permissions:
-      contents: write
 
     steps:
-      - name: Checkout repository
+      - name: Checkout Repository
         uses: actions/checkout@v4
 
-      - name: Setup Node.js
-        uses: actions/setup-node@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
         with:
-          node-version: '18'
+          python-version: "3.11"
 
-      - name: Install Dependencies
-        run: npm install puppeteer
-
-      - name: Run Scraper Script
-        run: node parse.js
-
-      - name: Commit and Push Files
+      - name: Install dependencies
         run: |
-          git config --global user.name "GitHub Actions Bot"
-          git config --global user.email "actions@github.com"
-          git add ayna_ott.json ayna_ott.m3u
-          git diff --staged --quiet || git commit -m "Auto updated Ayna OTT playlist: $(date +'%Y-%m-%d %H:%M:%S')"
-          git push
+          python -m pip install --upgrade pip
+          pip install httpx selectolax
+
+      - name: Run JagoBD Scraper
+        run: |
+          python - << 'EOF'
+          import asyncio
+          import json
+          import logging
+          import re
+          from pathlib import Path
+          from urllib.parse import urljoin
+          import httpx
+          from selectolax.lexbor import LexborHTMLParser as HTMLParser
+
+          logging.basicConfig(level=logging.INFO, format="[%(asctime)s] %(levelname)s: %(message)s")
+          log = logging.getLogger("JAGOBD")
+
+          CHANNELS_API = "https://www.jagobd.com/wp-json/jagobd/v1/channels"
+          BASE_SITE = "https://www.jagobd.com"
+          UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+
+          SEMAPHORE = asyncio.Semaphore(5)
+
+          def extract_m3u8_link(text: str) -> str | None:
+              if not text:
+                  return None
+              clean_text = text.replace(r"\/", "/")
+              # static.jagobd.com.bd অথবা যেকোনো playlist.m3u8 বা mono.m3u8 লিংক
+              m = re.search(r'(https?://[a-zA-Z0-9_\-\.]*(?:jagobd|static)[^\s"\'<>\\]*?\.m3u8(?:\?[^\s"\'<>\\]+)?)', clean_text)
+              if m:
+                  return m.group(1).strip("\"' ")
+              m_gen = re.search(r'(https?://[^\s"\'<>\\]+?\.m3u8(?:\?[^\s"\'<>\\]+)?)', clean_text)
+              if m_gen:
+                  return m_gen.group(1).strip("\"' ")
+              return None
+
+          async def resolve_channel_stream(client: httpx.AsyncClient, channel_page_url: str) -> str | None:
+              """চ্যানেল পেজ ও ভেতরের embed.php থেকে টোকেনসহ আসল m3u8 লিংক আনা"""
+              async with SEMAPHORE:
+                  try:
+                      headers = {"User-Agent": UA, "Referer": f"{BASE_SITE}/"}
+                      resp = await client.get(channel_page_url, headers=headers, follow_redirects=True, timeout=12.0)
+                      if resp.status_code != 200:
+                          return None
+
+                      # ১. পেজের ভেতর সরাসরি কোনো m3u8 থাকলে
+                      found = extract_m3u8_link(resp.text)
+                      if found:
+                          return found
+
+                      # ২. পেজের ভেতর embed.php আইফ্রেম খোঁজা (যেমন: tvzz.jagobd.com/embed.php?u=...&host=1)
+                      soup = HTMLParser(resp.content)
+                      embed_url = None
+                      for iframe in soup.css("iframe"):
+                          src = iframe.attributes.get("src", "")
+                          if "embed.php" in src or "tvzz.jagobd.com" in src:
+                              embed_url = urljoin(str(resp.url), src)
+                              break
+
+                      if not embed_url:
+                          m_embed = re.search(r'["\'](https?://tvzz\.jagobd\.com/embed\.php\?[^"\']+)["\']', resp.text)
+                          if m_embed:
+                              embed_url = m_embed.group(1)
+
+                      # ৩. এমবেড পেজ ফেচ করে আসল m3u8 সংগ্রহ
+                      if embed_url:
+                          emb_headers = {"User-Agent": UA, "Referer": channel_page_url}
+                          emb_resp = await client.get(embed_url, headers=emb_headers, follow_redirects=True, timeout=12.0)
+                          if emb_resp.status_code == 200:
+                              m3u8 = extract_m3u8_link(emb_resp.text)
+                              if m3u8:
+                                  return m3u8
+
+                              # tvzz.jagobd.com/api/play কল করার চেষ্টা
+                              m_post = re.search(r'["\']?c["\']?\s*:\s*["\']([^"\']+)["\']', emb_resp.text)
+                              play_url = "https://tvzz.jagobd.com/api/play"
+                              try:
+                                  play_headers = {
+                                      "User-Agent": UA,
+                                      "Referer": embed_url,
+                                      "Origin": "https://tvzz.jagobd.com"
+                                  }
+                                  play_resp = await client.post(play_url, headers=play_headers, timeout=8.0)
+                                  if play_resp.status_code == 200:
+                                      return extract_m3u8_link(play_resp.text)
+                              except Exception:
+                                  pass
+
+                  except Exception as e:
+                      log.debug(f"Error resolving {channel_page_url}: {e}")
+
+                  return None
+
+          async def main():
+              log.info("Starting JagoBD channels scan...")
+              async with httpx.AsyncClient(headers={"User-Agent": UA}, follow_redirects=True) as client:
+                  try:
+                      resp = await client.get(CHANNELS_API, timeout=15.0)
+                      if resp.status_code != 200:
+                          log.error(f"Channels API failed with status {resp.status_code}")
+                          return
+                      raw_channels = resp.json()
+                  except Exception as e:
+                      log.error(f"Failed to fetch channels API: {e}")
+                      return
+
+                  if not isinstance(raw_channels, list):
+                      log.warning("Unexpected API response format!")
+                      return
+
+                  log.info(f"Loaded {len(raw_channels)} total channels from API.")
+
+                  # প্রতিটি চ্যানেলের তথ্য পার্স করা
+                  channel_items = []
+                  for item in raw_channels:
+                      if isinstance(item, list) and len(item) >= 4:
+                          name = str(item[1]).strip()
+                          page_url = str(item[2]).strip().replace(r"\/", "/")
+                          logo = str(item[3]).strip().replace(r"\/", "/")
+                          category = str(item[4]).upper() if len(item) > 4 else "TV"
+                          channel_items.append({
+                              "name": name,
+                              "page_url": page_url,
+                              "logo": logo,
+                              "category": category
+                          })
+
+                  # স্ট্রিম লিঙ্ক সংগ্রহ করা
+                  log.info("Resolving live streaming URLs for channels...")
+                  tasks = [resolve_channel_stream(client, ch["page_url"]) for ch in channel_items]
+                  stream_results = await asyncio.gather(*tasks)
+
+                  m3u_lines = ["#EXTM3U"]
+                  json_list = []
+                  success_count = 0
+
+                  for ch, m3u8_url in zip(channel_items, stream_results):
+                      if m3u8_url:
+                          success_count += 1
+                          # প্লেয়ারের জন্য রেফারার ও ইউজার এজেন্ট বাইন্ডিং
+                          raw_link = f"{m3u8_url}|User-Agent={UA}&Referer=https://www.jagobd.com/&Origin=https://www.jagobd.com"
+
+                          # M3U ফরম্যাট
+                          m3u_lines.append(f'#EXTINF:-1 tvg-logo="{ch["logo"]}" group-title="{ch["category"]}", {ch["name"]}')
+                          m3u_lines.append(f'#EXTVLCOPT:http-referrer=https://www.jagobd.com/')
+                          m3u_lines.append(f'#EXTVLCOPT:http-user-agent={UA}')
+                          m3u_lines.append(raw_link)
+
+                          # JSON ফরম্যাট
+                          json_list.append({
+                              "name": ch["name"],
+                              "category": ch["category"],
+                              "logo": ch["logo"],
+                              "url": m3u8_url,
+                              "raw_link": raw_link,
+                              "headers": {
+                                  "User-Agent": UA,
+                                  "Referer": "https://www.jagobd.com/",
+                                  "Origin": "https://www.jagobd.com"
+                              }
+                          })
+
+                  # ফাইল সেভ করা
+                  Path("jagobd.m3u").write_text("\n".join(m3u_lines) + "\n", encoding="utf-8")
+                  Path("jagobd.json").write_text(json.dumps(json_list, indent=2, ensure_ascii=False), encoding="utf-8")
+                  log.info(f"Done! Successfully generated {success_count} active channels in jagobd.m3u and jagobd.json.")
+
+          asyncio.run(main())
+          EOF
+
+      - name: Commit and Push Changes
+        run: |
+          git config --local user.email "github-actions[bot]@users.noreply.github.com"
+          git config --local user.name "github-actions[bot]"
+          
+          git add jagobd.m3u jagobd.json
+          
+          if git diff --staged --quiet; then
+            echo "No changes found. Skipping commit."
+          else
+            git commit -m "Auto-update JagoBD Playlist [$(TZ='Asia/Dhaka' date '+%Y-%m-%d %I:%M %p BST')]"
+            git push
+          fi
