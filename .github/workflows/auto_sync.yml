@@ -46,37 +46,18 @@ jobs:
           PLAY_API = "https://tvzz.jagobd.com/api/play"
           UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
 
-          # আপনার বাংলাদেশি ব্রডব্যান্ড আইপি সাবনেট স্পুফিং হেডার্স
-          BD_IP = "103.224.55.36"
-          IP_HEADERS = {
-              "X-Forwarded-For": BD_IP,
-              "X-Real-IP": BD_IP,
-              "Client-IP": BD_IP,
-              "CF-Connecting-IP": BD_IP,
-              "True-Client-IP": BD_IP
-          }
-
           SEMAPHORE = asyncio.Semaphore(5)
 
-          def extract_and_fix_m3u8(text: str) -> str | None:
-              """m3u8 লিংক এক্সট্রাক্ট করে এবং আইপি সাবনেট n=103.224 নিশ্চিত করে"""
+          def extract_m3u8(text: str) -> str | None:
               if not text:
                   return None
               clean_text = text.replace(r"\/", "/")
-
               m = re.search(r'(https?://[a-zA-Z0-9_\-\.]*(?:jagobd|static)[^\s"\'<>\\]*?\.m3u8(?:\?[^\s"\'<>\\]+)?)', clean_text)
-              if not m:
-                  m = re.search(r'(https?://[^\s"\'<>\\]+?\.m3u8(?:\?[^\s"\'<>\\]+)?)', clean_text)
-
               if m:
-                  raw_url = m.group(1).strip("\"' ")
-                  # যদি গিটহাবের আমেরিকান আইপি সাবনেট (যেমন n=68.220 ইত্যাদি) চলে আসে,
-                  # তবে সেটিকে সরাসরি আপনার কার্যকর বাংলাদেশি সাবনেট n=103.224 দিয়ে ফিক্স করা
-                  fixed_url = re.sub(r'(&n=)[0-9\.]+', r'\g<1>103.224', raw_url)
-                  if "n=" not in fixed_url and "?" in fixed_url:
-                      fixed_url += "&n=103.224"
-                  return fixed_url
-
+                  return m.group(1).strip("\"' ")
+              m_gen = re.search(r'(https?://[^\s"\'<>\\]+?\.m3u8(?:\?[^\s"\'<>\\]+)?)', clean_text)
+              if m_gen:
+                  return m_gen.group(1).strip("\"' ")
               return None
 
           async def resolve_channel_stream(client: httpx.AsyncClient, channel_page_url: str) -> str | None:
@@ -84,18 +65,16 @@ jobs:
                   try:
                       headers = {
                           "User-Agent": UA,
-                          "Referer": f"{BASE_SITE}/",
-                          **IP_HEADERS
+                          "Referer": f"{BASE_SITE}/"
                       }
                       resp = await client.get(channel_page_url, headers=headers, follow_redirects=True, timeout=12.0)
                       if resp.status_code != 200:
                           return None
 
-                      found = extract_and_fix_m3u8(resp.text)
+                      found = extract_m3u8(resp.text)
                       if found:
                           return found
 
-                      # embed.php খোঁজা
                       soup = HTMLParser(resp.content)
                       embed_url = None
                       for iframe in soup.css("iframe"):
@@ -112,12 +91,11 @@ jobs:
                       if embed_url:
                           emb_headers = {
                               "User-Agent": UA,
-                              "Referer": channel_page_url,
-                              **IP_HEADERS
+                              "Referer": channel_page_url
                           }
                           emb_resp = await client.get(embed_url, headers=emb_headers, follow_redirects=True, timeout=12.0)
                           if emb_resp.status_code == 200:
-                              m3u8 = extract_and_fix_m3u8(emb_resp.text)
+                              m3u8 = extract_m3u8(emb_resp.text)
                               if m3u8:
                                   return m3u8
 
@@ -132,12 +110,11 @@ jobs:
                                       "User-Agent": UA,
                                       "Referer": embed_url,
                                       "Origin": "https://tvzz.jagobd.com",
-                                      "Content-Type": "application/x-www-form-urlencoded;charset=UTF-8",
-                                      **IP_HEADERS
+                                      "Content-Type": "application/x-www-form-urlencoded;charset=UTF-8"
                                   }
                                   post_resp = await client.post(PLAY_API, data={"t": token_value}, headers=post_headers, timeout=10.0)
                                   if post_resp.status_code == 200:
-                                      return extract_and_fix_m3u8(post_resp.text)
+                                      return extract_m3u8(post_resp.text)
 
                   except Exception as e:
                       log.debug(f"Error resolving {channel_page_url}: {e}")
@@ -145,12 +122,12 @@ jobs:
                   return None
 
           async def main():
-              log.info("Starting JagoBD channels scan with Bangladesh IP routing...")
-              async with httpx.AsyncClient(headers={"User-Agent": UA, **IP_HEADERS}, follow_redirects=True) as client:
+              log.info("Starting JagoBD channels scan...")
+              async with httpx.AsyncClient(headers={"User-Agent": UA}, follow_redirects=True) as client:
                   try:
                       resp = await client.get(CHANNELS_API, timeout=15.0)
                       if resp.status_code != 200:
-                          log.error(f"Channels API failed with status {resp.status_code}")
+                          log.error(f"Channels API failed: {resp.status_code}")
                           return
                       raw_channels = resp.json()
                   except Exception as e:
@@ -158,10 +135,7 @@ jobs:
                       return
 
                   if not isinstance(raw_channels, list):
-                      log.warning("Unexpected API response format!")
                       return
-
-                  log.info(f"Loaded {len(raw_channels)} total channels from API.")
 
                   channel_items = []
                   for item in raw_channels:
@@ -177,7 +151,7 @@ jobs:
                               "category": category
                           })
 
-                  log.info("Resolving live stream URLs for channels...")
+                  log.info(f"Loaded {len(channel_items)} channels. Resolving streams...")
                   tasks = [resolve_channel_stream(client, ch["page_url"]) for ch in channel_items]
                   stream_results = await asyncio.gather(*tasks)
 
@@ -188,7 +162,6 @@ jobs:
                   for ch, m3u8_url in zip(channel_items, stream_results):
                       if m3u8_url:
                           success_count += 1
-                          # প্লেয়ারের জন্য রেফারার বাইন্ডিং
                           raw_link = f"{m3u8_url}|User-Agent={UA}&Referer=https://www.jagobd.com/&Origin=https://www.jagobd.com"
 
                           m3u_lines.append(f'#EXTINF:-1 tvg-logo="{ch["logo"]}" group-title="{ch["category"]}", {ch["name"]}')
@@ -211,7 +184,7 @@ jobs:
 
                   Path("jagobd.m3u").write_text("\n".join(m3u_lines) + "\n", encoding="utf-8")
                   Path("jagobd.json").write_text(json.dumps(json_list, indent=2, ensure_ascii=False), encoding="utf-8")
-                  log.info(f"Done! Successfully generated {success_count} active channels with n=103.224 in jagobd.m3u.")
+                  log.info(f"Done! Successfully generated {success_count} channels in jagobd.m3u.")
 
           asyncio.run(main())
           EOF
@@ -226,6 +199,6 @@ jobs:
           if git diff --staged --quiet; then
             echo "No changes found. Skipping commit."
           else
-            git commit -m "Auto-update JagoBD Playlist (Fixed IP Binding) [$(TZ='Asia/Dhaka' date '+%Y-%m-%d %I:%M %p BST')]"
+            git commit -m "Auto-update JagoBD Playlist [$(TZ='Asia/Dhaka' date '+%Y-%m-%d %I:%M %p BST')]"
             git push
           fi
