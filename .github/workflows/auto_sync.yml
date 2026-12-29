@@ -1,11 +1,8 @@
 name: Update JagoBD Playlist
 
 on:
-  # প্রতি ১৫ মিনিট পর পর স্বয়ংক্রিয়ভাবে রান হবে
   schedule:
     - cron: "*/15 * * * *"
-
-  # গিটহাব ড্যাশবোর্ড থেকে যে কোনো সময় ম্যানুয়ালি রান করার অপশন
   workflow_dispatch:
 
 permissions:
@@ -46,6 +43,7 @@ jobs:
 
           CHANNELS_API = "https://www.jagobd.com/wp-json/jagobd/v1/channels"
           BASE_SITE = "https://www.jagobd.com"
+          PLAY_API = "https://tvzz.jagobd.com/api/play"
           UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
 
           SEMAPHORE = asyncio.Semaphore(5)
@@ -54,7 +52,6 @@ jobs:
               if not text:
                   return None
               clean_text = text.replace(r"\/", "/")
-              # static.jagobd.com.bd অথবা যেকোনো playlist.m3u8 বা mono.m3u8 লিংক
               m = re.search(r'(https?://[a-zA-Z0-9_\-\.]*(?:jagobd|static)[^\s"\'<>\\]*?\.m3u8(?:\?[^\s"\'<>\\]+)?)', clean_text)
               if m:
                   return m.group(1).strip("\"' ")
@@ -64,7 +61,7 @@ jobs:
               return None
 
           async def resolve_channel_stream(client: httpx.AsyncClient, channel_page_url: str) -> str | None:
-              """চ্যানেল পেজ ও ভেতরের embed.php থেকে টোকেনসহ আসল m3u8 লিংক আনা"""
+              """চ্যানেল পেজ ও embed.php থেকে t টোকেন নিয়ে api/play কল করা"""
               async with SEMAPHORE:
                   try:
                       headers = {"User-Agent": UA, "Referer": f"{BASE_SITE}/"}
@@ -72,12 +69,12 @@ jobs:
                       if resp.status_code != 200:
                           return None
 
-                      # ১. পেজের ভেতর সরাসরি কোনো m3u8 থাকলে
+                      # পেজে সরাসরি m3u8 থাকলে (যেমন এফএম রেডিওতে ছিল)
                       found = extract_m3u8_link(resp.text)
                       if found:
                           return found
 
-                      # ২. পেজের ভেতর embed.php আইফ্রেম খোঁজা (যেমন: tvzz.jagobd.com/embed.php?u=...&host=1)
+                      # embed.php আইফ্রেম খোঁজা (যেমন: tvzz.jagobd.com/embed.php?u=...&host=1)
                       soup = HTMLParser(resp.content)
                       embed_url = None
                       for iframe in soup.css("iframe"):
@@ -91,7 +88,6 @@ jobs:
                           if m_embed:
                               embed_url = m_embed.group(1)
 
-                      # ৩. এমবেড পেজ ফেচ করে আসল m3u8 সংগ্রহ
                       if embed_url:
                           emb_headers = {"User-Agent": UA, "Referer": channel_page_url}
                           emb_resp = await client.get(embed_url, headers=emb_headers, follow_redirects=True, timeout=12.0)
@@ -100,20 +96,25 @@ jobs:
                               if m3u8:
                                   return m3u8
 
-                              # tvzz.jagobd.com/api/play কল করার চেষ্টা
-                              m_post = re.search(r'["\']?c["\']?\s*:\s*["\']([^"\']+)["\']', emb_resp.text)
-                              play_url = "https://tvzz.jagobd.com/api/play"
-                              try:
-                                  play_headers = {
+                              # আপনার স্ক্রিনশটের ফর্ম ডাটা প্যারামিটার 't' খোঁজা
+                              token_match = re.search(r'["\']?t["\']?\s*[:=]\s*["\'](Wz[A-Za-z0-9_\-\.\+=]+)["\']', emb_resp.text)
+                              if not token_match:
+                                  # বিকল্প প্যাটার্ন (var token = "...", const t = "...")
+                                  token_match = re.search(r'(?:token|t)\s*=\s*["\']([^"\']{50,})["\']', emb_resp.text)
+
+                              if token_match:
+                                  token_value = token_match.group(1)
+                                  post_headers = {
                                       "User-Agent": UA,
                                       "Referer": embed_url,
-                                      "Origin": "https://tvzz.jagobd.com"
+                                      "Origin": "https://tvzz.jagobd.com",
+                                      "Content-Type": "application/x-www-form-urlencoded;charset=UTF-8"
                                   }
-                                  play_resp = await client.post(play_url, headers=play_headers, timeout=8.0)
-                                  if play_resp.status_code == 200:
-                                      return extract_m3u8_link(play_resp.text)
-                              except Exception:
-                                  pass
+                                  # স্ক্রিনশট অনুযায়ী Form data হিসেবে t পাঠানো
+                                  post_resp = await client.post(PLAY_API, data={"t": token_value}, headers=post_headers, timeout=10.0)
+                                  if post_resp.status_code == 200:
+                                      # JSON বা টেক্সট থেকে m3u8 এক্সট্রাক্ট করা
+                                      return extract_m3u8_link(post_resp.text)
 
                   except Exception as e:
                       log.debug(f"Error resolving {channel_page_url}: {e}")
@@ -139,7 +140,6 @@ jobs:
 
                   log.info(f"Loaded {len(raw_channels)} total channels from API.")
 
-                  # প্রতিটি চ্যানেলের তথ্য পার্স করা
                   channel_items = []
                   for item in raw_channels:
                       if isinstance(item, list) and len(item) >= 4:
@@ -154,8 +154,7 @@ jobs:
                               "category": category
                           })
 
-                  # স্ট্রিম লিঙ্ক সংগ্রহ করা
-                  log.info("Resolving live streaming URLs for channels...")
+                  log.info(f"Resolving live stream URLs for {len(channel_items)} channels...")
                   tasks = [resolve_channel_stream(client, ch["page_url"]) for ch in channel_items]
                   stream_results = await asyncio.gather(*tasks)
 
@@ -166,16 +165,13 @@ jobs:
                   for ch, m3u8_url in zip(channel_items, stream_results):
                       if m3u8_url:
                           success_count += 1
-                          # প্লেয়ারের জন্য রেফারার ও ইউজার এজেন্ট বাইন্ডিং
                           raw_link = f"{m3u8_url}|User-Agent={UA}&Referer=https://www.jagobd.com/&Origin=https://www.jagobd.com"
 
-                          # M3U ফরম্যাট
                           m3u_lines.append(f'#EXTINF:-1 tvg-logo="{ch["logo"]}" group-title="{ch["category"]}", {ch["name"]}')
                           m3u_lines.append(f'#EXTVLCOPT:http-referrer=https://www.jagobd.com/')
                           m3u_lines.append(f'#EXTVLCOPT:http-user-agent={UA}')
                           m3u_lines.append(raw_link)
 
-                          # JSON ফরম্যাট
                           json_list.append({
                               "name": ch["name"],
                               "category": ch["category"],
@@ -189,7 +185,6 @@ jobs:
                               }
                           })
 
-                  # ফাইল সেভ করা
                   Path("jagobd.m3u").write_text("\n".join(m3u_lines) + "\n", encoding="utf-8")
                   Path("jagobd.json").write_text(json.dumps(json_list, indent=2, ensure_ascii=False), encoding="utf-8")
                   log.info(f"Done! Successfully generated {success_count} active channels in jagobd.m3u and jagobd.json.")
