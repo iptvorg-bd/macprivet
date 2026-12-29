@@ -1,5 +1,929 @@
 [
   {
+    "name": "Asian TV",
+    "category": "TV",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2015/12/asiantv-155x158.webp",
+    "url": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/asian-test-sample-ok-d.stream/playlist.m3u8?st=ZfvUx5ATSTLquvcJIAYvfw&e=1798589631&n=68.220",
+    "raw_link": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/asian-test-sample-ok-d.stream/playlist.m3u8?st=ZfvUx5ATSTLquvcJIAYvfw&e=1798589631&n=68.220|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36&Referer=https://www.jagobd.com/&Origin=https://www.jagobd.com",
+    "headers": {
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+      "Referer": "https://www.jagobd.com/",
+      "Origin": "https://www.jagobd.com"
+    }
+  },
+  {
+    "name": "Jamuna TV",
+    "category": "TV",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2015/10/jamuna-150x150-150x150.webp",
+    "url": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/jamuna-test-sample-ok.stream/playlist.m3u8?st=TjlB7OaQY1mrqpdAuzVg8Q&e=1798589631&n=68.220",
+    "raw_link": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/jamuna-test-sample-ok.stream/playlist.m3u8?st=TjlB7OaQY1mrqpdAuzVg8Q&e=1798589631&n=68.220|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36&Referer=https://www.jagobd.com/&Origin=https://www.jagobd.com",
+    "headers": {
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+      "Referer": "https://www.jagobd.com/",
+      "Origin": "https://www.jagobd.com"
+    }
+  },
+  {
+    "name": "Channel 24",
+    "category": "TV",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2016/02/channel24-155x158.webp",
+    "url": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/channel24-sg-e8e.stream/playlist.m3u8?st=psSUMf5LK1x-VWaa9CFtEw&e=1798589631&n=68.220",
+    "raw_link": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/channel24-sg-e8e.stream/playlist.m3u8?st=psSUMf5LK1x-VWaa9CFtEw&e=1798589631&n=68.220|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36&Referer=https://www.jagobd.com/&Origin=https://www.jagobd.com",
+    "headers": {
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+      "Referer": "https://www.jagobd.com/",
+      "Origin": "https://www.jagobd.com"
+    }
+  },
+  {
+    "name": "Banglavision",
+    "category": "TV",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2015/10/bv-150x1501-150x150.webp",
+    "url": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/banglav000.stream/playlist.m3u8?st=hjYy4emPV4tcaiQjoL8Uog&e=1798589631&n=68.220",
+    "raw_link": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/banglav000.stream/playlist.m3u8?st=hjYy4emPV4tcaiQjoL8Uog&e=1798589631&n=68.220|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36&Referer=https://www.jagobd.com/&Origin=https://www.jagobd.com",
+    "headers": {
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+      "Referer": "https://www.jagobd.com/",
+      "Origin": "https://www.jagobd.com"
+    }
+  },
+  {
+    "name": "Ekattor TV",
+    "category": "TV",
+    "logo": "",
+    "url": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/somoyt000011226615544544.stream/playlist.m3u8?st=Bn-Eox_vM4Ei5zEnmtoXtQ&e=1798589632&n=68.220",
+    "raw_link": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/somoyt000011226615544544.stream/playlist.m3u8?st=Bn-Eox_vM4Ei5zEnmtoXtQ&e=1798589632&n=68.220|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36&Referer=https://www.jagobd.com/&Origin=https://www.jagobd.com",
+    "headers": {
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+      "Referer": "https://www.jagobd.com/",
+      "Origin": "https://www.jagobd.com"
+    }
+  },
+  {
+    "name": "Channeli",
+    "category": "TV",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2015/10/chi-150x150-150x150.webp",
+    "url": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/channeli-8-org.stream/playlist.m3u8?st=694pEd8Rmhm_eWOavxKDHw&e=1798589633&n=68.220",
+    "raw_link": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/channeli-8-org.stream/playlist.m3u8?st=694pEd8Rmhm_eWOavxKDHw&e=1798589633&n=68.220|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36&Referer=https://www.jagobd.com/&Origin=https://www.jagobd.com",
+    "headers": {
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+      "Referer": "https://www.jagobd.com/",
+      "Origin": "https://www.jagobd.com"
+    }
+  },
+  {
+    "name": "Independent TV",
+    "category": "TV",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2015/10/inds-155x158.webp",
+    "url": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/independent-8-org.stream/playlist.m3u8?st=ZGEOvSB7yBQW6q8qukaZ7Q&e=1798589633&n=68.220",
+    "raw_link": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/independent-8-org.stream/playlist.m3u8?st=ZGEOvSB7yBQW6q8qukaZ7Q&e=1798589633&n=68.220|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36&Referer=https://www.jagobd.com/&Origin=https://www.jagobd.com",
+    "headers": {
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+      "Referer": "https://www.jagobd.com/",
+      "Origin": "https://www.jagobd.com"
+    }
+  },
+  {
+    "name": "Somoy News",
+    "category": "TV",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2016/02/somoynews-155x158.webp",
+    "url": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/somoyt000011226615544544.stream/playlist.m3u8?st=g2M99qMn-6o8-Gbz8fy58A&e=1798589633&n=68.220",
+    "raw_link": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/somoyt000011226615544544.stream/playlist.m3u8?st=g2M99qMn-6o8-Gbz8fy58A&e=1798589633&n=68.220|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36&Referer=https://www.jagobd.com/&Origin=https://www.jagobd.com",
+    "headers": {
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+      "Referer": "https://www.jagobd.com/",
+      "Origin": "https://www.jagobd.com"
+    }
+  },
+  {
+    "name": "ATN News",
+    "category": "TV",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2016/08/atn-news-150x150.webp",
+    "url": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/atnws-sg.stream/playlist.m3u8?st=ytsdmGr_9e3zaGYqjoOtnQ&e=1798589633&n=68.220",
+    "raw_link": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/atnws-sg.stream/playlist.m3u8?st=ytsdmGr_9e3zaGYqjoOtnQ&e=1798589633&n=68.220|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36&Referer=https://www.jagobd.com/&Origin=https://www.jagobd.com",
+    "headers": {
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+      "Referer": "https://www.jagobd.com/",
+      "Origin": "https://www.jagobd.com"
+    }
+  },
+  {
+    "name": "Btv World",
+    "category": "TV",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2015/12/btv-155x158.webp",
+    "url": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/btvbd-office-sg.stream/playlist.m3u8?st=vJ_qh0rNUo_fQml0eppXjw&e=1798589633&n=68.220",
+    "raw_link": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/btvbd-office-sg.stream/playlist.m3u8?st=vJ_qh0rNUo_fQml0eppXjw&e=1798589633&n=68.220|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36&Referer=https://www.jagobd.com/&Origin=https://www.jagobd.com",
+    "headers": {
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+      "Referer": "https://www.jagobd.com/",
+      "Origin": "https://www.jagobd.com"
+    }
+  },
+  {
+    "name": "Parboto",
+    "category": "TV",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2024/12/Parbotta-TV-web-170x170.webp",
+    "url": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/parbototv.stream/playlist.m3u8?st=5LABi-ovC-kc0jxgA1A5Xg&e=1798589634&n=68.220",
+    "raw_link": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/parbototv.stream/playlist.m3u8?st=5LABi-ovC-kc0jxgA1A5Xg&e=1798589634&n=68.220|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36&Referer=https://www.jagobd.com/&Origin=https://www.jagobd.com",
+    "headers": {
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+      "Referer": "https://www.jagobd.com/",
+      "Origin": "https://www.jagobd.com"
+    }
+  },
+  {
+    "name": "Shadin Bangla TV",
+    "category": "TV",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2024/11/Shadin-bangla-213x170.webp",
+    "url": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/shadinbd1.stream/playlist.m3u8?st=0rEx8UFzXXRQIhHq2FJT_A&e=1798589634&n=68.220",
+    "raw_link": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/shadinbd1.stream/playlist.m3u8?st=0rEx8UFzXXRQIhHq2FJT_A&e=1798589634&n=68.220|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36&Referer=https://www.jagobd.com/&Origin=https://www.jagobd.com",
+    "headers": {
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+      "Referer": "https://www.jagobd.com/",
+      "Origin": "https://www.jagobd.com"
+    }
+  },
+  {
+    "name": "Jhankar TV Canada",
+    "category": "TV",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2019/05/Jhankartv-170x170.webp",
+    "url": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/jhankartv.stream/playlist.m3u8?st=BIFnbUOms14GLhp9ReCvnA&e=1798589634&n=68.220",
+    "raw_link": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/jhankartv.stream/playlist.m3u8?st=BIFnbUOms14GLhp9ReCvnA&e=1798589634&n=68.220|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36&Referer=https://www.jagobd.com/&Origin=https://www.jagobd.com",
+    "headers": {
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+      "Referer": "https://www.jagobd.com/",
+      "Origin": "https://www.jagobd.com"
+    }
+  },
+  {
+    "name": "ATN Bangla",
+    "category": "TV",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2015/12/atn-bangla1-155x158.webp",
+    "url": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/atnbd-8-org.stream/playlist.m3u8?st=dEBUuEkfzCWalENRYzqmpg&e=1798589634&n=68.220",
+    "raw_link": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/atnbd-8-org.stream/playlist.m3u8?st=dEBUuEkfzCWalENRYzqmpg&e=1798589634&n=68.220|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36&Referer=https://www.jagobd.com/&Origin=https://www.jagobd.com",
+    "headers": {
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+      "Referer": "https://www.jagobd.com/",
+      "Origin": "https://www.jagobd.com"
+    }
+  },
+  {
+    "name": "Bijoy TV",
+    "category": "TV",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2016/02/bijoytv-170x170.webp",
+    "url": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/bijoy00.stream/playlist.m3u8?st=iKWU9vVmq7RF_mH4zxmW5g&e=1798589634&n=68.220",
+    "raw_link": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/bijoy00.stream/playlist.m3u8?st=iKWU9vVmq7RF_mH4zxmW5g&e=1798589634&n=68.220|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36&Referer=https://www.jagobd.com/&Origin=https://www.jagobd.com",
+    "headers": {
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+      "Referer": "https://www.jagobd.com/",
+      "Origin": "https://www.jagobd.com"
+    }
+  },
+  {
+    "name": "ATN Music",
+    "category": "TV",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2015/12/atnmusic-155x158.webp",
+    "url": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/atnmusic.stream/playlist.m3u8?st=qHD6BpLnkm8S7_Pzc1qDQg&e=1798589635&n=68.220",
+    "raw_link": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/atnmusic.stream/playlist.m3u8?st=qHD6BpLnkm8S7_Pzc1qDQg&e=1798589635&n=68.220|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36&Referer=https://www.jagobd.com/&Origin=https://www.jagobd.com",
+    "headers": {
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+      "Referer": "https://www.jagobd.com/",
+      "Origin": "https://www.jagobd.com"
+    }
+  },
+  {
+    "name": "Boishakhi TV",
+    "category": "TV",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2015/10/BoishakhiTV-150x1501-150x150.webp",
+    "url": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/boishakhitv-org.stream/playlist.m3u8?st=C0TESBy6drVyi5HxlZQ17g&e=1798589635&n=68.220",
+    "raw_link": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/boishakhitv-org.stream/playlist.m3u8?st=C0TESBy6drVyi5HxlZQ17g&e=1798589635&n=68.220|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36&Referer=https://www.jagobd.com/&Origin=https://www.jagobd.com",
+    "headers": {
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+      "Referer": "https://www.jagobd.com/",
+      "Origin": "https://www.jagobd.com"
+    }
+  },
+  {
+    "name": "Btv Chittagong",
+    "category": "TV",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2017/08/3WUFkD8-132x91.webp",
+    "url": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/btvnational-ctg.stream/playlist.m3u8?st=8OezgM4ySg47BDOEmVLtYw&e=1798589635&n=68.220",
+    "raw_link": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/btvnational-ctg.stream/playlist.m3u8?st=8OezgM4ySg47BDOEmVLtYw&e=1798589635&n=68.220|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36&Referer=https://www.jagobd.com/&Origin=https://www.jagobd.com",
+    "headers": {
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+      "Referer": "https://www.jagobd.com/",
+      "Origin": "https://www.jagobd.com"
+    }
+  },
+  {
+    "name": "Channel S UK",
+    "category": "TV",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2017/01/channelsukup-150x150.webp",
+    "url": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/chsukoff.stream/playlist.m3u8?st=Yo9zIpemkHFdY799Pp2zTQ&e=1798589635&n=68.220",
+    "raw_link": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/chsukoff.stream/playlist.m3u8?st=Yo9zIpemkHFdY799Pp2zTQ&e=1798589635&n=68.220|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36&Referer=https://www.jagobd.com/&Origin=https://www.jagobd.com",
+    "headers": {
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+      "Referer": "https://www.jagobd.com/",
+      "Origin": "https://www.jagobd.com"
+    }
+  },
+  {
+    "name": "Varendra TV",
+    "category": "TV",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2017/01/varendro-tv-155x158.webp",
+    "url": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/varendratv.stream/playlist.m3u8?st=vz4ADXHw9JoAKfLbKPmBHQ&e=1798589635&n=68.220",
+    "raw_link": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/varendratv.stream/playlist.m3u8?st=vz4ADXHw9JoAKfLbKPmBHQ&e=1798589635&n=68.220|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36&Referer=https://www.jagobd.com/&Origin=https://www.jagobd.com",
+    "headers": {
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+      "Referer": "https://www.jagobd.com/",
+      "Origin": "https://www.jagobd.com"
+    }
+  },
+  {
+    "name": "BTV National",
+    "category": "TV",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2017/08/btvctg.png",
+    "url": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/btvnational1.stream/playlist.m3u8?st=HPW-8arJQuiYUlbVJzXCxQ&e=1798589636&n=68.220",
+    "raw_link": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/btvnational1.stream/playlist.m3u8?st=HPW-8arJQuiYUlbVJzXCxQ&e=1798589636&n=68.220|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36&Referer=https://www.jagobd.com/&Origin=https://www.jagobd.com",
+    "headers": {
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+      "Referer": "https://www.jagobd.com/",
+      "Origin": "https://www.jagobd.com"
+    }
+  },
+  {
+    "name": "DBC News",
+    "category": "TV",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2017/01/dbc-news-155x158.webp",
+    "url": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/dbcnews.stream/playlist.m3u8?st=0ZtFfzXXOv7At-XfpafUTw&e=1798589636&n=68.220",
+    "raw_link": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/dbcnews.stream/playlist.m3u8?st=0ZtFfzXXOv7At-XfpafUTw&e=1798589636&n=68.220|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36&Referer=https://www.jagobd.com/&Origin=https://www.jagobd.com",
+    "headers": {
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+      "Referer": "https://www.jagobd.com/",
+      "Origin": "https://www.jagobd.com"
+    }
+  },
+  {
+    "name": "RTV",
+    "category": "TV",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2017/01/rtvbd-155x158.webp",
+    "url": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/rtv-sg.stream/playlist.m3u8?st=NWR7ympeZ3rylMQXUEDEtQ&e=1798589636&n=68.220",
+    "raw_link": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/rtv-sg.stream/playlist.m3u8?st=NWR7ympeZ3rylMQXUEDEtQ&e=1798589636&n=68.220|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36&Referer=https://www.jagobd.com/&Origin=https://www.jagobd.com",
+    "headers": {
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+      "Referer": "https://www.jagobd.com/",
+      "Origin": "https://www.jagobd.com"
+    }
+  },
+  {
+    "name": "Ekushey TV",
+    "category": "TV",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2015/12/ekusheytv-155x158.webp",
+    "url": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/ekusheytv-8-org.stream/playlist.m3u8?st=qeHeKSTRrLWyxrKTM-jrXw&e=1798589636&n=68.220",
+    "raw_link": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/ekusheytv-8-org.stream/playlist.m3u8?st=qeHeKSTRrLWyxrKTM-jrXw&e=1798589636&n=68.220|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36&Referer=https://www.jagobd.com/&Origin=https://www.jagobd.com",
+    "headers": {
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+      "Referer": "https://www.jagobd.com/",
+      "Origin": "https://www.jagobd.com"
+    }
+  },
+  {
+    "name": "BTV News",
+    "category": "TV",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2024/12/btv-news--170x170.webp",
+    "url": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/btvbd-office-sg.stream/playlist.m3u8?st=kAojnyhMlzgxygH74NFzPg&e=1798589637&n=68.220",
+    "raw_link": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/btvbd-office-sg.stream/playlist.m3u8?st=kAojnyhMlzgxygH74NFzPg&e=1798589637&n=68.220|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36&Referer=https://www.jagobd.com/&Origin=https://www.jagobd.com",
+    "headers": {
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+      "Referer": "https://www.jagobd.com/",
+      "Origin": "https://www.jagobd.com"
+    }
+  },
+  {
+    "name": "Channel 9",
+    "category": "TV",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2015/10/ch9-150x150-150x150.webp",
+    "url": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/channel9hd.stream/playlist.m3u8?st=niaUXtAdXzaSC6txZWU3IA&e=1798589637&n=68.220",
+    "raw_link": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/channel9hd.stream/playlist.m3u8?st=niaUXtAdXzaSC6txZWU3IA&e=1798589637&n=68.220|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36&Referer=https://www.jagobd.com/&Origin=https://www.jagobd.com",
+    "headers": {
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+      "Referer": "https://www.jagobd.com/",
+      "Origin": "https://www.jagobd.com"
+    }
+  },
+  {
+    "name": "T SPORTS",
+    "category": "TV",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2019/12/t-sports-155x155.webp",
+    "url": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/titash.stream/playlist.m3u8?st=_7Ry4U8gaQTgmEemYis8KQ&e=1798589638&n=68.220",
+    "raw_link": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/titash.stream/playlist.m3u8?st=_7Ry4U8gaQTgmEemYis8KQ&e=1798589638&n=68.220|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36&Referer=https://www.jagobd.com/&Origin=https://www.jagobd.com",
+    "headers": {
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+      "Referer": "https://www.jagobd.com/",
+      "Origin": "https://www.jagobd.com"
+    }
+  },
+  {
+    "name": "Ntv Europe",
+    "category": "TV",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2016/02/ntveurope-155x158.webp",
+    "url": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/ntvuk00332211.stream/playlist.m3u8?st=fAj1XB8DFaZjATeu-Ki7Sg&e=1798589638&n=68.220",
+    "raw_link": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/ntvuk00332211.stream/playlist.m3u8?st=fAj1XB8DFaZjATeu-Ki7Sg&e=1798589638&n=68.220|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36&Referer=https://www.jagobd.com/&Origin=https://www.jagobd.com",
+    "headers": {
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+      "Referer": "https://www.jagobd.com/",
+      "Origin": "https://www.jagobd.com"
+    }
+  },
+  {
+    "name": "NEWS24 TV",
+    "category": "TV",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2016/08/news24-150x150.webp",
+    "url": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/news24local.stream/playlist.m3u8?st=e8z_7gAFMtnk_1yOH4VcoA&e=1798589638&n=68.220",
+    "raw_link": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/news24local.stream/playlist.m3u8?st=e8z_7gAFMtnk_1yOH4VcoA&e=1798589638&n=68.220|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36&Referer=https://www.jagobd.com/&Origin=https://www.jagobd.com",
+    "headers": {
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+      "Referer": "https://www.jagobd.com/",
+      "Origin": "https://www.jagobd.com"
+    }
+  },
+  {
+    "name": "BiswaBangla 24",
+    "category": "TV",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2022/03/Logo-Still-155x155.webp",
+    "url": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/biswabanglatv.stream/playlist.m3u8?st=3g6OoKzGqh5DXjYVuDmRGg&e=1798589638&n=68.220",
+    "raw_link": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/biswabanglatv.stream/playlist.m3u8?st=3g6OoKzGqh5DXjYVuDmRGg&e=1798589638&n=68.220|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36&Referer=https://www.jagobd.com/&Origin=https://www.jagobd.com",
+    "headers": {
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+      "Referer": "https://www.jagobd.com/",
+      "Origin": "https://www.jagobd.com"
+    }
+  },
+  {
+    "name": "SA TV",
+    "category": "TV",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2015/12/satvs-155x158.webp",
+    "url": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/satvoff5666.stream/playlist.m3u8?st=UGdJlN5ivsZEQr4eTZ2FJg&e=1798589638&n=68.220",
+    "raw_link": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/satvoff5666.stream/playlist.m3u8?st=UGdJlN5ivsZEQr4eTZ2FJg&e=1798589638&n=68.220|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36&Referer=https://www.jagobd.com/&Origin=https://www.jagobd.com",
+    "headers": {
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+      "Referer": "https://www.jagobd.com/",
+      "Origin": "https://www.jagobd.com"
+    }
+  },
+  {
+    "name": "Ekattor TV",
+    "category": "TV",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2015/10/ekattors-150x150-150x150.webp",
+    "url": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/ekattor.stream/playlist.m3u8?st=jiBt6aK9YIeDCgDgn5id6g&e=1798589639&n=68.220",
+    "raw_link": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/ekattor.stream/playlist.m3u8?st=jiBt6aK9YIeDCgDgn5id6g&e=1798589639&n=68.220|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36&Referer=https://www.jagobd.com/&Origin=https://www.jagobd.com",
+    "headers": {
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+      "Referer": "https://www.jagobd.com/",
+      "Origin": "https://www.jagobd.com"
+    }
+  },
+  {
+    "name": "BanglaTV",
+    "category": "TV",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2017/05/banglatvhd-1-150x150.webp",
+    "url": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/banglatvhd.stream/playlist.m3u8?st=sFAKG2u2em7qP_6W7LRmGw&e=1798589639&n=68.220",
+    "raw_link": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/banglatvhd.stream/playlist.m3u8?st=sFAKG2u2em7qP_6W7LRmGw&e=1798589639&n=68.220|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36&Referer=https://www.jagobd.com/&Origin=https://www.jagobd.com",
+    "headers": {
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+      "Referer": "https://www.jagobd.com/",
+      "Origin": "https://www.jagobd.com"
+    }
+  },
+  {
+    "name": "Ananda TV",
+    "category": "TV",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2018/04/Anandatvupdate-155x158.webp",
+    "url": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/anandatv.stream/playlist.m3u8?st=neWWlHznm5KYYFwlkFXeaA&e=1798589639&n=68.220",
+    "raw_link": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/anandatv.stream/playlist.m3u8?st=neWWlHznm5KYYFwlkFXeaA&e=1798589639&n=68.220|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36&Referer=https://www.jagobd.com/&Origin=https://www.jagobd.com",
+    "headers": {
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+      "Referer": "https://www.jagobd.com/",
+      "Origin": "https://www.jagobd.com"
+    }
+  },
+  {
+    "name": "Mohona TV",
+    "category": "TV",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2016/02/mohona-155x158.webp",
+    "url": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/mohonatv.stream/playlist.m3u8?st=potX_Sj87YpalCAA4INR-A&e=1798589639&n=68.220",
+    "raw_link": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/mohonatv.stream/playlist.m3u8?st=potX_Sj87YpalCAA4INR-A&e=1798589639&n=68.220|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36&Referer=https://www.jagobd.com/&Origin=https://www.jagobd.com",
+    "headers": {
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+      "Referer": "https://www.jagobd.com/",
+      "Origin": "https://www.jagobd.com"
+    }
+  },
+  {
+    "name": "ATN Bangla UK",
+    "category": "TV",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2017/01/atnbanglauk11-155x158.webp",
+    "url": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/atnbanglauk-off.stream/playlist.m3u8?st=DkATQ6xPQ7O5tHCRuzCs_g&e=1798589640&n=68.220",
+    "raw_link": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/atnbanglauk-off.stream/playlist.m3u8?st=DkATQ6xPQ7O5tHCRuzCs_g&e=1798589640&n=68.220|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36&Referer=https://www.jagobd.com/&Origin=https://www.jagobd.com",
+    "headers": {
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+      "Referer": "https://www.jagobd.com/",
+      "Origin": "https://www.jagobd.com"
+    }
+  },
+  {
+    "name": "MillenniumTV | USA",
+    "category": "TV",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2016/02/mileninumTV-155x158.webp",
+    "url": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/millenniumtv-odr-up2.stream/playlist.m3u8?st=cKcTNXB0pmlR7cVimTA6IQ&e=1798589640&n=68.220",
+    "raw_link": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/millenniumtv-odr-up2.stream/playlist.m3u8?st=cKcTNXB0pmlR7cVimTA6IQ&e=1798589640&n=68.220|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36&Referer=https://www.jagobd.com/&Origin=https://www.jagobd.com",
+    "headers": {
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+      "Referer": "https://www.jagobd.com/",
+      "Origin": "https://www.jagobd.com"
+    }
+  },
+  {
+    "name": "ATN Islamic TV",
+    "category": "TV",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2016/02/atnislamictv-155x158.webp",
+    "url": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/atnislamictv.stream/playlist.m3u8?st=Q25y6NK30aNvXTCiAaUUhA&e=1798589640&n=68.220",
+    "raw_link": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/atnislamictv.stream/playlist.m3u8?st=Q25y6NK30aNvXTCiAaUUhA&e=1798589640&n=68.220|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36&Referer=https://www.jagobd.com/&Origin=https://www.jagobd.com",
+    "headers": {
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+      "Referer": "https://www.jagobd.com/",
+      "Origin": "https://www.jagobd.com"
+    }
+  },
+  {
+    "name": "GaanBangla TV",
+    "category": "TV",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2015/12/gaanbangla-155x158.webp",
+    "url": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/gaanbangla-8-orgd.stream/playlist.m3u8?st=6G_-5KRwcFky-pvb9tIIHQ&e=1798589640&n=68.220",
+    "raw_link": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/gaanbangla-8-orgd.stream/playlist.m3u8?st=6G_-5KRwcFky-pvb9tIIHQ&e=1798589640&n=68.220|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36&Referer=https://www.jagobd.com/&Origin=https://www.jagobd.com",
+    "headers": {
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+      "Referer": "https://www.jagobd.com/",
+      "Origin": "https://www.jagobd.com"
+    }
+  },
+  {
+    "name": "My TV",
+    "category": "TV",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2015/12/mytv-155x158.webp",
+    "url": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/mytv-up-off.stream/playlist.m3u8?st=xs5Zp3Ct29UyFg3cClO0Lw&e=1798589640&n=68.220",
+    "raw_link": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/mytv-up-off.stream/playlist.m3u8?st=xs5Zp3Ct29UyFg3cClO0Lw&e=1798589640&n=68.220|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36&Referer=https://www.jagobd.com/&Origin=https://www.jagobd.com",
+    "headers": {
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+      "Referer": "https://www.jagobd.com/",
+      "Origin": "https://www.jagobd.com"
+    }
+  },
+  {
+    "name": "CB24 TV",
+    "category": "TV",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2024/01/CB24-PP-LOGO-170x170.webp",
+    "url": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/cb24.stream/playlist.m3u8?st=8EhFuuYYyvN3nEwS0x5UxQ&e=1798589641&n=68.220",
+    "raw_link": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/cb24.stream/playlist.m3u8?st=8EhFuuYYyvN3nEwS0x5UxQ&e=1798589641&n=68.220|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36&Referer=https://www.jagobd.com/&Origin=https://www.jagobd.com",
+    "headers": {
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+      "Referer": "https://www.jagobd.com/",
+      "Origin": "https://www.jagobd.com"
+    }
+  },
+  {
+    "name": "Movie Bangla",
+    "category": "TV",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2016/02/moviebangla-155x158.webp",
+    "url": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/moviebanglalink2.stream/playlist.m3u8?st=HtP7EE-TRM3ImmEroG_buA&e=1798589641&n=68.220",
+    "raw_link": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/moviebanglalink2.stream/playlist.m3u8?st=HtP7EE-TRM3ImmEroG_buA&e=1798589641&n=68.220|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36&Referer=https://www.jagobd.com/&Origin=https://www.jagobd.com",
+    "headers": {
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+      "Referer": "https://www.jagobd.com/",
+      "Origin": "https://www.jagobd.com"
+    }
+  },
+  {
+    "name": "USA – AB TV USA",
+    "category": "TV",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2020/05/ABtv-Log--150x150.webp",
+    "url": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/abtvusa.stream/playlist.m3u8?st=o7CAB5orUbUsa2CTFtYa3Q&e=1798589641&n=68.220",
+    "raw_link": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/abtvusa.stream/playlist.m3u8?st=o7CAB5orUbUsa2CTFtYa3Q&e=1798589641&n=68.220|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36&Referer=https://www.jagobd.com/&Origin=https://www.jagobd.com",
+    "headers": {
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+      "Referer": "https://www.jagobd.com/",
+      "Origin": "https://www.jagobd.com"
+    }
+  },
+  {
+    "name": "Nexus TV",
+    "category": "TV",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2021/07/nexustv-155x155.webp",
+    "url": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/nexustv.stream/playlist.m3u8?st=BDhsEAYsvgrYVQ1qORND5g&e=1798589641&n=68.220",
+    "raw_link": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/nexustv.stream/playlist.m3u8?st=BDhsEAYsvgrYVQ1qORND5g&e=1798589641&n=68.220|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36&Referer=https://www.jagobd.com/&Origin=https://www.jagobd.com",
+    "headers": {
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+      "Referer": "https://www.jagobd.com/",
+      "Origin": "https://www.jagobd.com"
+    }
+  },
+  {
+    "name": "DesheBideshe TV | Canada",
+    "category": "TV",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2016/08/deshebideshe-1-170x170.webp",
+    "url": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/deshebideshe.stream/playlist.m3u8?st=HnBiakvo0FGIApsOfhLDcw&e=1798589642&n=68.220",
+    "raw_link": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/deshebideshe.stream/playlist.m3u8?st=HnBiakvo0FGIApsOfhLDcw&e=1798589642&n=68.220|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36&Referer=https://www.jagobd.com/&Origin=https://www.jagobd.com",
+    "headers": {
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+      "Referer": "https://www.jagobd.com/",
+      "Origin": "https://www.jagobd.com"
+    }
+  },
+  {
+    "name": "Ekhon TV",
+    "category": "TV",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2024/08/ekhontv-155x155.webp",
+    "url": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/globaltv.stream/playlist.m3u8?st=DaqW-TQcyUTxjqcup9o1rg&e=1798589643&n=68.220",
+    "raw_link": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/globaltv.stream/playlist.m3u8?st=DaqW-TQcyUTxjqcup9o1rg&e=1798589643&n=68.220|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36&Referer=https://www.jagobd.com/&Origin=https://www.jagobd.com",
+    "headers": {
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+      "Referer": "https://www.jagobd.com/",
+      "Origin": "https://www.jagobd.com"
+    }
+  },
+  {
+    "name": "Jago News 24",
+    "category": "TV",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2024/08/pran-RFL-170x170.webp",
+    "url": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/jagonews24.stream/playlist.m3u8?st=tGaaIajv4Aj_EOHeCfwRqw&e=1798589643&n=68.220",
+    "raw_link": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/jagonews24.stream/playlist.m3u8?st=tGaaIajv4Aj_EOHeCfwRqw&e=1798589643&n=68.220|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36&Referer=https://www.jagobd.com/&Origin=https://www.jagobd.com",
+    "headers": {
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+      "Referer": "https://www.jagobd.com/",
+      "Origin": "https://www.jagobd.com"
+    }
+  },
+  {
+    "name": "Gazi Television – GTV",
+    "category": "TV",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2024/11/gtv-170x170.webp",
+    "url": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/gazibdz.stream/playlist.m3u8?st=rdS7bl9op5yZNVnO1GzhkA&e=1798589643&n=68.220",
+    "raw_link": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/gazibdz.stream/playlist.m3u8?st=rdS7bl9op5yZNVnO1GzhkA&e=1798589643&n=68.220|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36&Referer=https://www.jagobd.com/&Origin=https://www.jagobd.com",
+    "headers": {
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+      "Referer": "https://www.jagobd.com/",
+      "Origin": "https://www.jagobd.com"
+    }
+  },
+  {
+    "name": "iBTV USA",
+    "category": "TV",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2024/09/ibtv-170x170.webp",
+    "url": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/ibtvus.stream/playlist.m3u8?st=GM0nQWGzsL-yigmgKA7FMQ&e=1798589643&n=68.220",
+    "raw_link": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/ibtvus.stream/playlist.m3u8?st=GM0nQWGzsL-yigmgKA7FMQ&e=1798589643&n=68.220|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36&Referer=https://www.jagobd.com/&Origin=https://www.jagobd.com",
+    "headers": {
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+      "Referer": "https://www.jagobd.com/",
+      "Origin": "https://www.jagobd.com"
+    }
+  },
+  {
+    "name": "Songsad TV",
+    "category": "TV",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2017/01/songsodtv-155x158.webp",
+    "url": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/songsodtv-world.stream/playlist.m3u8?st=B2DSbxgRyoOIwTGw2WqVpQ&e=1798589643&n=68.220",
+    "raw_link": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/songsodtv-world.stream/playlist.m3u8?st=B2DSbxgRyoOIwTGw2WqVpQ&e=1798589643&n=68.220|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36&Referer=https://www.jagobd.com/&Origin=https://www.jagobd.com",
+    "headers": {
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+      "Referer": "https://www.jagobd.com/",
+      "Origin": "https://www.jagobd.com"
+    }
+  },
+  {
+    "name": "Al Jazeera",
+    "category": "TV",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2019/09/AljazeeraTV-170x170.webp",
+    "url": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/aljazeera.stream/playlist.m3u8?st=n3QzI8N565L07QDAJHXgVQ&e=1798589644&n=68.220",
+    "raw_link": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/aljazeera.stream/playlist.m3u8?st=n3QzI8N565L07QDAJHXgVQ&e=1798589644&n=68.220|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36&Referer=https://www.jagobd.com/&Origin=https://www.jagobd.com",
+    "headers": {
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+      "Referer": "https://www.jagobd.com/",
+      "Origin": "https://www.jagobd.com"
+    }
+  },
+  {
+    "name": "NRB TV | Canada",
+    "category": "TV",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2016/08/nrb-150x150.webp",
+    "url": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/nrb-eu.stream/playlist.m3u8?st=sOtONNBAyAjK0g6rvZNQjw&e=1798589644&n=68.220",
+    "raw_link": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/nrb-eu.stream/playlist.m3u8?st=sOtONNBAyAjK0g6rvZNQjw&e=1798589644&n=68.220|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36&Referer=https://www.jagobd.com/&Origin=https://www.jagobd.com",
+    "headers": {
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+      "Referer": "https://www.jagobd.com/",
+      "Origin": "https://www.jagobd.com"
+    }
+  },
+  {
+    "name": "IQRA Bangla TV UK",
+    "category": "TV",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2017/01/IQRA-BANGLA-TV-155x155.webp",
+    "url": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/iqrabanglatvoffice.stream/playlist.m3u8?st=HRRoIpA8pG7eAylW5BIlMw&e=1798589644&n=68.220",
+    "raw_link": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/iqrabanglatvoffice.stream/playlist.m3u8?st=HRRoIpA8pG7eAylW5BIlMw&e=1798589644&n=68.220|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36&Referer=https://www.jagobd.com/&Origin=https://www.jagobd.com",
+    "headers": {
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+      "Referer": "https://www.jagobd.com/",
+      "Origin": "https://www.jagobd.com"
+    }
+  },
+  {
+    "name": "Azan TV Canada",
+    "category": "TV",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2019/04/azantvs-170x170.webp",
+    "url": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/azantv.stream/playlist.m3u8?st=dv3xP4ImVeRDKefZS9iIEw&e=1798589645&n=68.220",
+    "raw_link": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/azantv.stream/playlist.m3u8?st=dv3xP4ImVeRDKefZS9iIEw&e=1798589645&n=68.220|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36&Referer=https://www.jagobd.com/&Origin=https://www.jagobd.com",
+    "headers": {
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+      "Referer": "https://www.jagobd.com/",
+      "Origin": "https://www.jagobd.com"
+    }
+  },
+  {
+    "name": "Channel i Europe",
+    "category": "TV",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2016/02/channelieurope-155x158.webp",
+    "url": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/channelieurope6854.stream/playlist.m3u8?st=K1ghze_HKTmD_QMzP42oHA&e=1798589645&n=68.220",
+    "raw_link": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/channelieurope6854.stream/playlist.m3u8?st=K1ghze_HKTmD_QMzP42oHA&e=1798589645&n=68.220|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36&Referer=https://www.jagobd.com/&Origin=https://www.jagobd.com",
+    "headers": {
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+      "Referer": "https://www.jagobd.com/",
+      "Origin": "https://www.jagobd.com"
+    }
+  },
+  {
+    "name": "Global TV Bangladesh",
+    "category": "TV",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2021/11/globaltv-170x170.webp",
+    "url": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/Global-tv.stream/playlist.m3u8?st=YZ7fSIh2rPkgb9y_gwLZWg&e=1798589645&n=68.220",
+    "raw_link": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/Global-tv.stream/playlist.m3u8?st=YZ7fSIh2rPkgb9y_gwLZWg&e=1798589645&n=68.220|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36&Referer=https://www.jagobd.com/&Origin=https://www.jagobd.com",
+    "headers": {
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+      "Referer": "https://www.jagobd.com/",
+      "Origin": "https://www.jagobd.com"
+    }
+  },
+  {
+    "name": "iON TV UK",
+    "category": "TV",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2017/10/iontvuk-150x150.webp",
+    "url": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/iontvuk.stream/playlist.m3u8?st=hjIj-OS64ivLGiyCbIwRqg&e=1798589646&n=68.220",
+    "raw_link": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/iontvuk.stream/playlist.m3u8?st=hjIj-OS64ivLGiyCbIwRqg&e=1798589646&n=68.220|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36&Referer=https://www.jagobd.com/&Origin=https://www.jagobd.com",
+    "headers": {
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+      "Referer": "https://www.jagobd.com/",
+      "Origin": "https://www.jagobd.com"
+    }
+  },
+  {
+    "name": "RTV Music",
+    "category": "TV",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2017/01/rtvmusic-155x158.webp",
+    "url": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/rtvmusic.stream/playlist.m3u8?st=pTUgLA3H93dF2o3RPIbszA&e=1798589646&n=68.220",
+    "raw_link": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/rtvmusic.stream/playlist.m3u8?st=pTUgLA3H93dF2o3RPIbszA&e=1798589646&n=68.220|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36&Referer=https://www.jagobd.com/&Origin=https://www.jagobd.com",
+    "headers": {
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+      "Referer": "https://www.jagobd.com/",
+      "Origin": "https://www.jagobd.com"
+    }
+  },
+  {
+    "name": "IN-Amar Digital",
+    "category": "TV",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2024/09/amardigital-1-170x170.webp",
+    "url": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/amardigital.stream/playlist.m3u8?st=DtH0Wkkz4yH_MyFxJRx2vA&e=1798589646&n=68.220",
+    "raw_link": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/amardigital.stream/playlist.m3u8?st=DtH0Wkkz4yH_MyFxJRx2vA&e=1798589646&n=68.220|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36&Referer=https://www.jagobd.com/&Origin=https://www.jagobd.com",
+    "headers": {
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+      "Referer": "https://www.jagobd.com/",
+      "Origin": "https://www.jagobd.com"
+    }
+  },
+  {
+    "name": "TV ONE UK",
+    "category": "TV",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2016/02/TVONE-LOGO-Colour-155x155.webp",
+    "url": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/tvoneuksni.stream/playlist.m3u8?st=qUfvD_DcJSPAuE4B2fm3CQ&e=1798589647&n=68.220",
+    "raw_link": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/tvoneuksni.stream/playlist.m3u8?st=qUfvD_DcJSPAuE4B2fm3CQ&e=1798589647&n=68.220|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36&Referer=https://www.jagobd.com/&Origin=https://www.jagobd.com",
+    "headers": {
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+      "Referer": "https://www.jagobd.com/",
+      "Origin": "https://www.jagobd.com"
+    }
+  },
+  {
+    "name": "TBN 24 TV",
+    "category": "TV",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2016/02/tbn24-155x158.webp",
+    "url": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/tbn24dr.stream/playlist.m3u8?st=NMHM_EsbyQCH_KZns7iQvw&e=1798589647&n=68.220",
+    "raw_link": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/tbn24dr.stream/playlist.m3u8?st=NMHM_EsbyQCH_KZns7iQvw&e=1798589647&n=68.220|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36&Referer=https://www.jagobd.com/&Origin=https://www.jagobd.com",
+    "headers": {
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+      "Referer": "https://www.jagobd.com/",
+      "Origin": "https://www.jagobd.com"
+    }
+  },
+  {
+    "name": "Deen TV UK",
+    "category": "TV",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2021/05/Deentv-155x155.webp",
+    "url": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/deentv.stream/playlist.m3u8?st=sQ8F9fsfeLS_76Dh9I5Ffg&e=1798589647&n=68.220",
+    "raw_link": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/deentv.stream/playlist.m3u8?st=sQ8F9fsfeLS_76Dh9I5Ffg&e=1798589647&n=68.220|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36&Referer=https://www.jagobd.com/&Origin=https://www.jagobd.com",
+    "headers": {
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+      "Referer": "https://www.jagobd.com/",
+      "Origin": "https://www.jagobd.com"
+    }
+  },
+  {
+    "name": "Bangla TV UK",
+    "category": "TV",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2017/01/bangkatvukhd-150x150.webp",
+    "url": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/banglatvuk.stream/playlist.m3u8?st=_vJQEA8sMDzJKT52WdjOMw&e=1798589648&n=68.220",
+    "raw_link": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/banglatvuk.stream/playlist.m3u8?st=_vJQEA8sMDzJKT52WdjOMw&e=1798589648&n=68.220|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36&Referer=https://www.jagobd.com/&Origin=https://www.jagobd.com",
+    "headers": {
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+      "Referer": "https://www.jagobd.com/",
+      "Origin": "https://www.jagobd.com"
+    }
+  },
+  {
+    "name": "Time Televison | USA",
+    "category": "TV",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2016/02/timetv-155x158.webp",
+    "url": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/timetvusa.stream/playlist.m3u8?st=fFxIsZbNrN0ZK3cvi9m22Q&e=1798589648&n=68.220",
+    "raw_link": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/timetvusa.stream/playlist.m3u8?st=fFxIsZbNrN0ZK3cvi9m22Q&e=1798589648&n=68.220|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36&Referer=https://www.jagobd.com/&Origin=https://www.jagobd.com",
+    "headers": {
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+      "Referer": "https://www.jagobd.com/",
+      "Origin": "https://www.jagobd.com"
+    }
+  },
+  {
+    "name": "Samay Kolkata",
+    "category": "TV",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2024/08/samaykolkata-170x170.webp",
+    "url": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/samaykolkata.stream/playlist.m3u8?st=CWxb5-zHIVDLgnjOuEFsaA&e=1798589648&n=68.220",
+    "raw_link": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/samaykolkata.stream/playlist.m3u8?st=CWxb5-zHIVDLgnjOuEFsaA&e=1798589648&n=68.220|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36&Referer=https://www.jagobd.com/&Origin=https://www.jagobd.com",
+    "headers": {
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+      "Referer": "https://www.jagobd.com/",
+      "Origin": "https://www.jagobd.com"
+    }
+  },
+  {
+    "name": "Shikor TV Canada",
+    "category": "TV",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2025/09/shikortv1-170x170.webp",
+    "url": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/shikortv.stream/playlist.m3u8?st=heTjEurYgrOk5p07BKOqxg&e=1798589648&n=68.220",
+    "raw_link": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/shikortv.stream/playlist.m3u8?st=heTjEurYgrOk5p07BKOqxg&e=1798589648&n=68.220|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36&Referer=https://www.jagobd.com/&Origin=https://www.jagobd.com",
+    "headers": {
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+      "Referer": "https://www.jagobd.com/",
+      "Origin": "https://www.jagobd.com"
+    }
+  },
+  {
+    "name": "Madani Ch. Bangla",
+    "category": "TV",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2020/05/Madani-Channel-Bangla-155x155.webp",
+    "url": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/madanitvbangla.stream1/playlist.m3u8?st=cGw6as1sJWQhaLfUf3rSxA&e=1798589649&n=68.220",
+    "raw_link": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/madanitvbangla.stream1/playlist.m3u8?st=cGw6as1sJWQhaLfUf3rSxA&e=1798589649&n=68.220|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36&Referer=https://www.jagobd.com/&Origin=https://www.jagobd.com",
+    "headers": {
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+      "Referer": "https://www.jagobd.com/",
+      "Origin": "https://www.jagobd.com"
+    }
+  },
+  {
+    "name": "IN-Zodiak TV",
+    "category": "TV",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2024/09/zodiaktv-170x170.webp",
+    "url": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/zodiaktv.stream/playlist.m3u8?st=mTdIjblEm7exQdtzIZog8w&e=1798589649&n=68.220",
+    "raw_link": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/zodiaktv.stream/playlist.m3u8?st=mTdIjblEm7exQdtzIZog8w&e=1798589649&n=68.220|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36&Referer=https://www.jagobd.com/&Origin=https://www.jagobd.com",
+    "headers": {
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+      "Referer": "https://www.jagobd.com/",
+      "Origin": "https://www.jagobd.com"
+    }
+  },
+  {
+    "name": "Green TV",
+    "category": "TV",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2022/12/green-tv-155x155.webp",
+    "url": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/greentv.stream/playlist.m3u8?st=UvEUMgLgdwBn9WKIjl1hgg&e=1798589650&n=68.220",
+    "raw_link": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/greentv.stream/playlist.m3u8?st=UvEUMgLgdwBn9WKIjl1hgg&e=1798589650&n=68.220|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36&Referer=https://www.jagobd.com/&Origin=https://www.jagobd.com",
+    "headers": {
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+      "Referer": "https://www.jagobd.com/",
+      "Origin": "https://www.jagobd.com"
+    }
+  },
+  {
+    "name": "Channel S BD",
+    "category": "TV",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2024/08/chsbd-155x170.webp",
+    "url": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/channels.stream/playlist.m3u8?st=UJMrdLQbmUW_e39_fXLaaQ&e=1798589650&n=68.220",
+    "raw_link": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/channels.stream/playlist.m3u8?st=UJMrdLQbmUW_e39_fXLaaQ&e=1798589650&n=68.220|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36&Referer=https://www.jagobd.com/&Origin=https://www.jagobd.com",
+    "headers": {
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+      "Referer": "https://www.jagobd.com/",
+      "Origin": "https://www.jagobd.com"
+    }
+  },
+  {
+    "name": "JonmoBhumi TV |Australia",
+    "category": "TV",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2017/08/Jonmobhumi-Logo-2-179x120.webp",
+    "url": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/jonmobhumitv.stream/playlist.m3u8?st=bCRsK-R1EA77Rg-fUtrs1A&e=1798589650&n=68.220",
+    "raw_link": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/jonmobhumitv.stream/playlist.m3u8?st=bCRsK-R1EA77Rg-fUtrs1A&e=1798589650&n=68.220|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36&Referer=https://www.jagobd.com/&Origin=https://www.jagobd.com",
+    "headers": {
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+      "Referer": "https://www.jagobd.com/",
+      "Origin": "https://www.jagobd.com"
+    }
+  },
+  {
+    "name": "Desh TV",
+    "category": "TV",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2022/12/DESH-TV1-155x155.webp",
+    "url": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/deshtv.stream/playlist.m3u8?st=3AwAbUdB5wQDL3pTcj6fPQ&e=1798589651&n=68.220",
+    "raw_link": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/deshtv.stream/playlist.m3u8?st=3AwAbUdB5wQDL3pTcj6fPQ&e=1798589651&n=68.220|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36&Referer=https://www.jagobd.com/&Origin=https://www.jagobd.com",
+    "headers": {
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+      "Referer": "https://www.jagobd.com/",
+      "Origin": "https://www.jagobd.com"
+    }
+  },
+  {
+    "name": "Matri Bhumi TV",
+    "category": "TV",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2024/10/matribhumi-170x170.webp",
+    "url": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/matribhumitv.stream/playlist.m3u8?st=JbtjKXScbnZMOSYHohLhOg&e=1798589651&n=68.220",
+    "raw_link": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/matribhumitv.stream/playlist.m3u8?st=JbtjKXScbnZMOSYHohLhOg&e=1798589651&n=68.220|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36&Referer=https://www.jagobd.com/&Origin=https://www.jagobd.com",
+    "headers": {
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+      "Referer": "https://www.jagobd.com/",
+      "Origin": "https://www.jagobd.com"
+    }
+  },
+  {
+    "name": "Makkah Live",
+    "category": "TV",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2020/05/MakkahLive-170x170.webp",
+    "url": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/makkah.stream/playlist.m3u8?st=VvfE8mHmLk9QQ2qX3aaVrg&e=1798589652&n=68.220",
+    "raw_link": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/makkah.stream/playlist.m3u8?st=VvfE8mHmLk9QQ2qX3aaVrg&e=1798589652&n=68.220|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36&Referer=https://www.jagobd.com/&Origin=https://www.jagobd.com",
+    "headers": {
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+      "Referer": "https://www.jagobd.com/",
+      "Origin": "https://www.jagobd.com"
+    }
+  },
+  {
+    "name": "DW News",
+    "category": "TV",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2019/07/dwnews-170x170.webp",
+    "url": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/dwnews.stream/playlist.m3u8?st=XVt88HvVBVike0aFBvFxUQ&e=1798589652&n=68.220",
+    "raw_link": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/dwnews.stream/playlist.m3u8?st=XVt88HvVBVike0aFBvFxUQ&e=1798589652&n=68.220|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36&Referer=https://www.jagobd.com/&Origin=https://www.jagobd.com",
+    "headers": {
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+      "Referer": "https://www.jagobd.com/",
+      "Origin": "https://www.jagobd.com"
+    }
+  },
+  {
+    "name": "France 24",
+    "category": "TV",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2019/07/francenews24-170x170.webp",
+    "url": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/fr24.stream/playlist.m3u8?st=sj5gdlCq_uYexswqTqH42g&e=1798589653&n=68.220",
+    "raw_link": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/fr24.stream/playlist.m3u8?st=sj5gdlCq_uYexswqTqH42g&e=1798589653&n=68.220|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36&Referer=https://www.jagobd.com/&Origin=https://www.jagobd.com",
+    "headers": {
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+      "Referer": "https://www.jagobd.com/",
+      "Origin": "https://www.jagobd.com"
+    }
+  },
+  {
+    "name": "Peace TV Bangla",
+    "category": "TV",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2024/08/logo_50-170x170.webp",
+    "url": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/peacetvban.stream/playlist.m3u8?st=OBV05MiAeu6tQRkwYD8FTw&e=1798589653&n=68.220",
+    "raw_link": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/peacetvban.stream/playlist.m3u8?st=OBV05MiAeu6tQRkwYD8FTw&e=1798589653&n=68.220|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36&Referer=https://www.jagobd.com/&Origin=https://www.jagobd.com",
+    "headers": {
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+      "Referer": "https://www.jagobd.com/",
+      "Origin": "https://www.jagobd.com"
+    }
+  },
+  {
     "name": "Spice FM 96.4",
     "category": "RADIO",
     "logo": "https://www.jagobd.com/wp-content/uploads/2017/05/spicefm-150x150.webp",
@@ -12,11 +936,875 @@
     }
   },
   {
+    "name": "NAN TV",
+    "category": "TV",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2019/11/NAN-TV-Logo-02-155x155.webp",
+    "url": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/flixsrktv.stream/playlist.m3u8?st=gAnmUffYsqQMY4ii7cR2Lg&e=1798589653&n=68.220",
+    "raw_link": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/flixsrktv.stream/playlist.m3u8?st=gAnmUffYsqQMY4ii7cR2Lg&e=1798589653&n=68.220|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36&Referer=https://www.jagobd.com/&Origin=https://www.jagobd.com",
+    "headers": {
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+      "Referer": "https://www.jagobd.com/",
+      "Origin": "https://www.jagobd.com"
+    }
+  },
+  {
+    "name": "Medina Live",
+    "category": "TV",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2020/05/Medina-Live-170x170.webp",
+    "url": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/madina.stream/playlist.m3u8?st=1NBsrlK88Q8fPUICYQ7w-w&e=1798589654&n=68.220",
+    "raw_link": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/madina.stream/playlist.m3u8?st=1NBsrlK88Q8fPUICYQ7w-w&e=1798589654&n=68.220|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36&Referer=https://www.jagobd.com/&Origin=https://www.jagobd.com",
+    "headers": {
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+      "Referer": "https://www.jagobd.com/",
+      "Origin": "https://www.jagobd.com"
+    }
+  },
+  {
+    "name": "Voice of America | VOA TV",
+    "category": "TV",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2019/10/vooa-170x170.webp",
+    "url": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/voa.stream/playlist.m3u8?st=3tN5JOSc3RNFmZvnzo0ryA&e=1798589654&n=68.220",
+    "raw_link": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/voa.stream/playlist.m3u8?st=3tN5JOSc3RNFmZvnzo0ryA&e=1798589654&n=68.220|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36&Referer=https://www.jagobd.com/&Origin=https://www.jagobd.com",
+    "headers": {
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+      "Referer": "https://www.jagobd.com/",
+      "Origin": "https://www.jagobd.com"
+    }
+  },
+  {
+    "name": "Digi Bangla TV",
+    "category": "TV",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2018/04/digibangla24update-155x158.webp",
+    "url": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/digibangla.stream/playlist.m3u8?st=5lEiFrAF2hHPUcc6rv0sdQ&e=1798589655&n=68.220",
+    "raw_link": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/digibangla.stream/playlist.m3u8?st=5lEiFrAF2hHPUcc6rv0sdQ&e=1798589655&n=68.220|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36&Referer=https://www.jagobd.com/&Origin=https://www.jagobd.com",
+    "headers": {
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+      "Referer": "https://www.jagobd.com/",
+      "Origin": "https://www.jagobd.com"
+    }
+  },
+  {
+    "name": "Sananda TV",
+    "category": "TV",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2024/10/sananda-170x170.webp",
+    "url": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/sanandatv.stream/playlist.m3u8?st=agyXa4pabSx18V2a6nKW2Q&e=1798589655&n=68.220",
+    "raw_link": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/sanandatv.stream/playlist.m3u8?st=agyXa4pabSx18V2a6nKW2Q&e=1798589655&n=68.220|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36&Referer=https://www.jagobd.com/&Origin=https://www.jagobd.com",
+    "headers": {
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+      "Referer": "https://www.jagobd.com/",
+      "Origin": "https://www.jagobd.com"
+    }
+  },
+  {
+    "name": "B24C",
+    "category": "TV",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2023/01/b24c-1-155x155.webp",
+    "url": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/b24c.stream/playlist.m3u8?st=uUSfBXsrqdQfu7qNf9GjRg&e=1798589654&n=68.220",
+    "raw_link": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/b24c.stream/playlist.m3u8?st=uUSfBXsrqdQfu7qNf9GjRg&e=1798589654&n=68.220|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36&Referer=https://www.jagobd.com/&Origin=https://www.jagobd.com",
+    "headers": {
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+      "Referer": "https://www.jagobd.com/",
+      "Origin": "https://www.jagobd.com"
+    }
+  },
+  {
+    "name": "RT News",
+    "category": "TV",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2019/08/rtnews-171x170.webp",
+    "url": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/rtnews.stream/playlist.m3u8?st=ImC251Ccli59yogibaedBA&e=1798589656&n=68.220",
+    "raw_link": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/rtnews.stream/playlist.m3u8?st=ImC251Ccli59yogibaedBA&e=1798589656&n=68.220|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36&Referer=https://www.jagobd.com/&Origin=https://www.jagobd.com",
+    "headers": {
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+      "Referer": "https://www.jagobd.com/",
+      "Origin": "https://www.jagobd.com"
+    }
+  },
+  {
+    "name": "Channel 52 USA",
+    "category": "TV",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2024/12/ch52-1-170x170.webp",
+    "url": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/channel25usa.stream/playlist.m3u8?st=eCBgGiMK1IDb2TLf_L_rJw&e=1798589656&n=68.220",
+    "raw_link": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/channel25usa.stream/playlist.m3u8?st=eCBgGiMK1IDb2TLf_L_rJw&e=1798589656&n=68.220|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36&Referer=https://www.jagobd.com/&Origin=https://www.jagobd.com",
+    "headers": {
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+      "Referer": "https://www.jagobd.com/",
+      "Origin": "https://www.jagobd.com"
+    }
+  },
+  {
+    "name": "Makkah TV",
+    "category": "TV",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2021/04/makkahtv-155x155.webp",
+    "url": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/makkahtv.stream/playlist.m3u8?st=5XKsRkqb3AiKpbAm2s-pew&e=1798589656&n=68.220",
+    "raw_link": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/makkahtv.stream/playlist.m3u8?st=5XKsRkqb3AiKpbAm2s-pew&e=1798589656&n=68.220|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36&Referer=https://www.jagobd.com/&Origin=https://www.jagobd.com",
+    "headers": {
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+      "Referer": "https://www.jagobd.com/",
+      "Origin": "https://www.jagobd.com"
+    }
+  },
+  {
+    "name": "IN – Aamar Bangla",
+    "category": "TV",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2022/07/Aamar-Bangla-155x155.webp",
+    "url": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/amarbanglatv.stream/playlist.m3u8?st=6-L0OdtjKmLdp23i3lT9aA&e=1798589656&n=68.220",
+    "raw_link": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/amarbanglatv.stream/playlist.m3u8?st=6-L0OdtjKmLdp23i3lT9aA&e=1798589656&n=68.220|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36&Referer=https://www.jagobd.com/&Origin=https://www.jagobd.com",
+    "headers": {
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+      "Referer": "https://www.jagobd.com/",
+      "Origin": "https://www.jagobd.com"
+    }
+  },
+  {
     "name": "Radio Din Raat FM",
     "category": "RADIO",
     "logo": "https://www.jagobd.com/wp-content/uploads/2017/05/radiodinraat-150x150.webp",
     "url": "https://mtv.sunplex.live/Radio-dinraat/tracks-a1/mono.m3u8",
     "raw_link": "https://mtv.sunplex.live/Radio-dinraat/tracks-a1/mono.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36&Referer=https://www.jagobd.com/&Origin=https://www.jagobd.com",
+    "headers": {
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+      "Referer": "https://www.jagobd.com/",
+      "Origin": "https://www.jagobd.com"
+    }
+  },
+  {
+    "name": "FREEDOM",
+    "category": "TV",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2019/09/freedom-155x155.webp",
+    "url": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/uatv.stream/playlist.m3u8?st=wWBBhfyhhP9_NWx2Wgi1gA&e=1798589657&n=68.220",
+    "raw_link": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/uatv.stream/playlist.m3u8?st=wWBBhfyhhP9_NWx2Wgi1gA&e=1798589657&n=68.220|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36&Referer=https://www.jagobd.com/&Origin=https://www.jagobd.com",
+    "headers": {
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+      "Referer": "https://www.jagobd.com/",
+      "Origin": "https://www.jagobd.com"
+    }
+  },
+  {
+    "name": "Ayna TV",
+    "category": "TV",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2025/07/ayna-170x170.webp",
+    "url": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/ayna.stream/playlist.m3u8?st=hy_cfg8zhBQLAG6BIoZNfA&e=1798589658&n=68.220",
+    "raw_link": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/ayna.stream/playlist.m3u8?st=hy_cfg8zhBQLAG6BIoZNfA&e=1798589658&n=68.220|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36&Referer=https://www.jagobd.com/&Origin=https://www.jagobd.com",
+    "headers": {
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+      "Referer": "https://www.jagobd.com/",
+      "Origin": "https://www.jagobd.com"
+    }
+  },
+  {
+    "name": "CGTN",
+    "category": "TV",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2022/10/CGTN-155x155.webp",
+    "url": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/cgtn.stream/playlist.m3u8?st=-8fBoPAZvksgNSn2TF9DRQ&e=1798589658&n=68.220",
+    "raw_link": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/cgtn.stream/playlist.m3u8?st=-8fBoPAZvksgNSn2TF9DRQ&e=1798589658&n=68.220|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36&Referer=https://www.jagobd.com/&Origin=https://www.jagobd.com",
+    "headers": {
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+      "Referer": "https://www.jagobd.com/",
+      "Origin": "https://www.jagobd.com"
+    }
+  },
+  {
+    "name": "Cumilla 24",
+    "category": "TV",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2020/05/Cumilla24-155x155.webp",
+    "url": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/cumilla24bd.stream/playlist.m3u8?st=GkFR2CTOBvDNI4yy1rFb8A&e=1798589658&n=68.220",
+    "raw_link": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/cumilla24bd.stream/playlist.m3u8?st=GkFR2CTOBvDNI4yy1rFb8A&e=1798589658&n=68.220|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36&Referer=https://www.jagobd.com/&Origin=https://www.jagobd.com",
+    "headers": {
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+      "Referer": "https://www.jagobd.com/",
+      "Origin": "https://www.jagobd.com"
+    }
+  },
+  {
+    "name": "Music Bangla",
+    "category": "TV",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2024/12/musicbangla-152x170.webp",
+    "url": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/musicbangla44.stream/playlist.m3u8?st=e_OQxs2TSVDdDlWSDztBYg&e=1798589658&n=68.220",
+    "raw_link": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/musicbangla44.stream/playlist.m3u8?st=e_OQxs2TSVDdDlWSDztBYg&e=1798589658&n=68.220|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36&Referer=https://www.jagobd.com/&Origin=https://www.jagobd.com",
+    "headers": {
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+      "Referer": "https://www.jagobd.com/",
+      "Origin": "https://www.jagobd.com"
+    }
+  },
+  {
+    "name": "Channel Europe",
+    "category": "TV",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2022/12/cheu-170x170.webp",
+    "url": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/channeleurope.stream/playlist.m3u8?st=Yhvd43gYdaQHoBDkdKSj3w&e=1798589659&n=68.220",
+    "raw_link": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/channeleurope.stream/playlist.m3u8?st=Yhvd43gYdaQHoBDkdKSj3w&e=1798589659&n=68.220|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36&Referer=https://www.jagobd.com/&Origin=https://www.jagobd.com",
+    "headers": {
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+      "Referer": "https://www.jagobd.com/",
+      "Origin": "https://www.jagobd.com"
+    }
+  },
+  {
+    "name": "Discover Pakistan",
+    "category": "TV",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2024/09/discoverpakistan-170x170.webp",
+    "url": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/discoverpakistan.stream/playlist.m3u8?st=c12mEhoaNBzyOOEhFiM7VA&e=1798589659&n=68.220",
+    "raw_link": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/discoverpakistan.stream/playlist.m3u8?st=c12mEhoaNBzyOOEhFiM7VA&e=1798589659&n=68.220|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36&Referer=https://www.jagobd.com/&Origin=https://www.jagobd.com",
+    "headers": {
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+      "Referer": "https://www.jagobd.com/",
+      "Origin": "https://www.jagobd.com"
+    }
+  },
+  {
+    "name": "IPTV – Alpona TV",
+    "category": "TV",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2020/06/alponatv-155x155.webp",
+    "url": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/alponatv.stream/playlist.m3u8?st=bAloV8Lwaxo5yvvGo78GWA&e=1798589659&n=68.220",
+    "raw_link": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/alponatv.stream/playlist.m3u8?st=bAloV8Lwaxo5yvvGo78GWA&e=1798589659&n=68.220|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36&Referer=https://www.jagobd.com/&Origin=https://www.jagobd.com",
+    "headers": {
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+      "Referer": "https://www.jagobd.com/",
+      "Origin": "https://www.jagobd.com"
+    }
+  },
+  {
+    "name": "CGTN Documentary",
+    "category": "TV",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2022/10/CGTN_Doc-155x155.webp",
+    "url": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/cgtndoc.stream/playlist.m3u8?st=6pnHxAqulJeYSIN8kL0jUQ&e=1798589659&n=68.220",
+    "raw_link": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/cgtndoc.stream/playlist.m3u8?st=6pnHxAqulJeYSIN8kL0jUQ&e=1798589659&n=68.220|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36&Referer=https://www.jagobd.com/&Origin=https://www.jagobd.com",
+    "headers": {
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+      "Referer": "https://www.jagobd.com/",
+      "Origin": "https://www.jagobd.com"
+    }
+  },
+  {
+    "name": "Tehelka TV",
+    "category": "TV",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2021/03/TehelkaTV-155x155.webp",
+    "url": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/tehelkatv.stream/playlist.m3u8?st=REyg3FrJknKBpP8cc7OPCA&e=1798589660&n=68.220",
+    "raw_link": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/tehelkatv.stream/playlist.m3u8?st=REyg3FrJknKBpP8cc7OPCA&e=1798589660&n=68.220|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36&Referer=https://www.jagobd.com/&Origin=https://www.jagobd.com",
+    "headers": {
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+      "Referer": "https://www.jagobd.com/",
+      "Origin": "https://www.jagobd.com"
+    }
+  },
+  {
+    "name": "Millennium24 | USA",
+    "category": "TV",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2020/08/millennium24-155x155.webp",
+    "url": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/mnews24.stream/playlist.m3u8?st=lUF6gulyqM-CM-QDIcPwlg&e=1798589660&n=68.220",
+    "raw_link": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/mnews24.stream/playlist.m3u8?st=lUF6gulyqM-CM-QDIcPwlg&e=1798589660&n=68.220|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36&Referer=https://www.jagobd.com/&Origin=https://www.jagobd.com",
+    "headers": {
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+      "Referer": "https://www.jagobd.com/",
+      "Origin": "https://www.jagobd.com"
+    }
+  },
+  {
+    "name": "BARTOMAN TELEVISION",
+    "category": "TV",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2025/02/bartoman-web-170x170.webp",
+    "url": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/bartomantv.stream/playlist.m3u8?st=XfmwT0dsbE4w9azTU4wacA&e=1798589660&n=68.220",
+    "raw_link": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/bartomantv.stream/playlist.m3u8?st=XfmwT0dsbE4w9azTU4wacA&e=1798589660&n=68.220|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36&Referer=https://www.jagobd.com/&Origin=https://www.jagobd.com",
+    "headers": {
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+      "Referer": "https://www.jagobd.com/",
+      "Origin": "https://www.jagobd.com"
+    }
+  },
+  {
+    "name": "Doyel TV | Canada",
+    "category": "TV",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2020/12/Doyel-TV--155x155.webp",
+    "url": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/doyeltv.stream/playlist.m3u8?st=2V3jMbEI0CAFZBO4ffb36w&e=1798589660&n=68.220",
+    "raw_link": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/doyeltv.stream/playlist.m3u8?st=2V3jMbEI0CAFZBO4ffb36w&e=1798589660&n=68.220|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36&Referer=https://www.jagobd.com/&Origin=https://www.jagobd.com",
+    "headers": {
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+      "Referer": "https://www.jagobd.com/",
+      "Origin": "https://www.jagobd.com"
+    }
+  },
+  {
+    "name": "Channel 1",
+    "category": "TV",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2026/04/Channel1Bangladesh-1-170x170.webp",
+    "url": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/channel1bd.stream/playlist.m3u8?st=yW07HloXYWo5G51xR1sAxw&e=1798589661&n=68.220",
+    "raw_link": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/channel1bd.stream/playlist.m3u8?st=yW07HloXYWo5G51xR1sAxw&e=1798589661&n=68.220|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36&Referer=https://www.jagobd.com/&Origin=https://www.jagobd.com",
+    "headers": {
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+      "Referer": "https://www.jagobd.com/",
+      "Origin": "https://www.jagobd.com"
+    }
+  },
+  {
+    "name": "Prime TV",
+    "category": "TV",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2024/08/Prime-Tv-Jagobd-170x170.webp",
+    "url": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/primetv.stream/playlist.m3u8?st=cqLDgaG7xMdxOAM0faZPhg&e=1798589661&n=68.220",
+    "raw_link": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/primetv.stream/playlist.m3u8?st=cqLDgaG7xMdxOAM0faZPhg&e=1798589661&n=68.220|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36&Referer=https://www.jagobd.com/&Origin=https://www.jagobd.com",
+    "headers": {
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+      "Referer": "https://www.jagobd.com/",
+      "Origin": "https://www.jagobd.com"
+    }
+  },
+  {
+    "name": "V2BEAT TV Europe",
+    "category": "TV",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2020/05/V2BEATTV-155x155.webp",
+    "url": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/v2beattv.stream/playlist.m3u8?st=vaJE_uPvr6Qqsy3EIH-NVQ&e=1798589661&n=68.220",
+    "raw_link": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/v2beattv.stream/playlist.m3u8?st=vaJE_uPvr6Qqsy3EIH-NVQ&e=1798589661&n=68.220|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36&Referer=https://www.jagobd.com/&Origin=https://www.jagobd.com",
+    "headers": {
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+      "Referer": "https://www.jagobd.com/",
+      "Origin": "https://www.jagobd.com"
+    }
+  },
+  {
+    "name": "Gbangla Tv",
+    "category": "TV",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2025/07/G-Bangla-170x170.webp",
+    "url": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/toronitv.stream/playlist.m3u8?st=DVGXWdbg9DaBDBATQ8UVQQ&e=1798589661&n=68.220",
+    "raw_link": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/toronitv.stream/playlist.m3u8?st=DVGXWdbg9DaBDBATQ8UVQQ&e=1798589661&n=68.220|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36&Referer=https://www.jagobd.com/&Origin=https://www.jagobd.com",
+    "headers": {
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+      "Referer": "https://www.jagobd.com/",
+      "Origin": "https://www.jagobd.com"
+    }
+  },
+  {
+    "name": "Deshi TV",
+    "category": "TV",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2024/09/desitv-170x170.webp",
+    "url": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/deshitv.stream/playlist.m3u8?st=YGQ7ubE6Ti0iVZ1UJRUnJQ&e=1798589661&n=68.220",
+    "raw_link": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/deshitv.stream/playlist.m3u8?st=YGQ7ubE6Ti0iVZ1UJRUnJQ&e=1798589661&n=68.220|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36&Referer=https://www.jagobd.com/&Origin=https://www.jagobd.com",
+    "headers": {
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+      "Referer": "https://www.jagobd.com/",
+      "Origin": "https://www.jagobd.com"
+    }
+  },
+  {
+    "name": "Ruposhi Bangla TV",
+    "category": "TV",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2024/09/unnamed-170x170.webp",
+    "url": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/ruposhi.stream/playlist.m3u8?st=Zhn-p-M-JRWRHTokS07fTA&e=1798589662&n=68.220",
+    "raw_link": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/ruposhi.stream/playlist.m3u8?st=Zhn-p-M-JRWRHTokS07fTA&e=1798589662&n=68.220|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36&Referer=https://www.jagobd.com/&Origin=https://www.jagobd.com",
+    "headers": {
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+      "Referer": "https://www.jagobd.com/",
+      "Origin": "https://www.jagobd.com"
+    }
+  },
+  {
+    "name": "Channel 16",
+    "category": "TV",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2026/01/channel16-170x170.webp",
+    "url": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/channel16bd.stream/playlist.m3u8?st=OLTBVdNizQ3ZpR_2DovvkQ&e=1798589662&n=68.220",
+    "raw_link": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/channel16bd.stream/playlist.m3u8?st=OLTBVdNizQ3ZpR_2DovvkQ&e=1798589662&n=68.220|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36&Referer=https://www.jagobd.com/&Origin=https://www.jagobd.com",
+    "headers": {
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+      "Referer": "https://www.jagobd.com/",
+      "Origin": "https://www.jagobd.com"
+    }
+  },
+  {
+    "name": "Star News",
+    "category": "TV",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2025/12/images-170x170.webp",
+    "url": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/starnewsbd.stream/playlist.m3u8?st=DHBU_tU3kMQZOrTT_NrUkA&e=1798589662&n=68.220",
+    "raw_link": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/starnewsbd.stream/playlist.m3u8?st=DHBU_tU3kMQZOrTT_NrUkA&e=1798589662&n=68.220|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36&Referer=https://www.jagobd.com/&Origin=https://www.jagobd.com",
+    "headers": {
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+      "Referer": "https://www.jagobd.com/",
+      "Origin": "https://www.jagobd.com"
+    }
+  },
+  {
+    "name": "IN-Ananda Barta",
+    "category": "TV",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2024/08/ANANDABARTA-170x170.webp",
+    "url": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/anandabarta.stream/playlist.m3u8?st=_XjlPlJSNFBQ3iY_M8iARw&e=1798589662&n=68.220",
+    "raw_link": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/anandabarta.stream/playlist.m3u8?st=_XjlPlJSNFBQ3iY_M8iARw&e=1798589662&n=68.220|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36&Referer=https://www.jagobd.com/&Origin=https://www.jagobd.com",
+    "headers": {
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+      "Referer": "https://www.jagobd.com/",
+      "Origin": "https://www.jagobd.com"
+    }
+  },
+  {
+    "name": "Islamic TV",
+    "category": "TV",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2026/01/Islamictvbd-170x170.webp",
+    "url": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/islamictvbd.stream/playlist.m3u8?st=Su3_0Vq7IWOmqfJufeHglQ&e=1798589663&n=68.220",
+    "raw_link": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/islamictvbd.stream/playlist.m3u8?st=Su3_0Vq7IWOmqfJufeHglQ&e=1798589663&n=68.220|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36&Referer=https://www.jagobd.com/&Origin=https://www.jagobd.com",
+    "headers": {
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+      "Referer": "https://www.jagobd.com/",
+      "Origin": "https://www.jagobd.com"
+    }
+  },
+  {
+    "name": "CSB News USA",
+    "category": "TV",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2024/01/CSB-NEWS-USA-TV-Logo-170x170.webp",
+    "url": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/csbnewsbd.stream/playlist.m3u8?st=ViYZ83tU8xEMK_MCoF672g&e=1798589663&n=68.220",
+    "raw_link": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/csbnewsbd.stream/playlist.m3u8?st=ViYZ83tU8xEMK_MCoF672g&e=1798589663&n=68.220|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36&Referer=https://www.jagobd.com/&Origin=https://www.jagobd.com",
+    "headers": {
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+      "Referer": "https://www.jagobd.com/",
+      "Origin": "https://www.jagobd.com"
+    }
+  },
+  {
+    "name": "Islam Ch Bangla",
+    "category": "TV",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2024/08/icb-170x170.webp",
+    "url": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/islamchbangla.stream/playlist.m3u8?st=4c4uYrwHej9mzVzEDPKMrQ&e=1798589663&n=68.220",
+    "raw_link": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/islamchbangla.stream/playlist.m3u8?st=4c4uYrwHej9mzVzEDPKMrQ&e=1798589663&n=68.220|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36&Referer=https://www.jagobd.com/&Origin=https://www.jagobd.com",
+    "headers": {
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+      "Referer": "https://www.jagobd.com/",
+      "Origin": "https://www.jagobd.com"
+    }
+  },
+  {
+    "name": "LiVE Hajj 2021",
+    "category": "TV",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2017/08/hajj2020-155x155.webp",
+    "url": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/hajjlive.stream/playlist.m3u8?st=5oqbozRXFETwvwtRDMT_AQ&e=1798589664&n=68.220",
+    "raw_link": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/hajjlive.stream/playlist.m3u8?st=5oqbozRXFETwvwtRDMT_AQ&e=1798589664&n=68.220|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36&Referer=https://www.jagobd.com/&Origin=https://www.jagobd.com",
+    "headers": {
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+      "Referer": "https://www.jagobd.com/",
+      "Origin": "https://www.jagobd.com"
+    }
+  },
+  {
+    "name": "IN-HOME TV",
+    "category": "TV",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2024/08/hometv-170x170.webp",
+    "url": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/hometv.stream/playlist.m3u8?st=S3T95u1hcnm15_UgG1t1ng&e=1798589665&n=68.220",
+    "raw_link": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/hometv.stream/playlist.m3u8?st=S3T95u1hcnm15_UgG1t1ng&e=1798589665&n=68.220|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36&Referer=https://www.jagobd.com/&Origin=https://www.jagobd.com",
+    "headers": {
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+      "Referer": "https://www.jagobd.com/",
+      "Origin": "https://www.jagobd.com"
+    }
+  },
+  {
+    "name": "Desh Bangla TV",
+    "category": "TV",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2025/11/Deshbangla-TV-final--170x170.webp",
+    "url": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/deshbanglatv.stream/playlist.m3u8?st=lPfiOeUOkBKQZv1_TaDurA&e=1798589664&n=68.220",
+    "raw_link": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/deshbanglatv.stream/playlist.m3u8?st=lPfiOeUOkBKQZv1_TaDurA&e=1798589664&n=68.220|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36&Referer=https://www.jagobd.com/&Origin=https://www.jagobd.com",
+    "headers": {
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+      "Referer": "https://www.jagobd.com/",
+      "Origin": "https://www.jagobd.com"
+    }
+  },
+  {
+    "name": "IN-Express News",
+    "category": "TV",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2024/10/expressnews-170x170.webp",
+    "url": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/expressnews.stream/playlist.m3u8?st=uSMmeQWMK1npsGLtGJmbFw&e=1798589664&n=68.220",
+    "raw_link": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/expressnews.stream/playlist.m3u8?st=uSMmeQWMK1npsGLtGJmbFw&e=1798589664&n=68.220|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36&Referer=https://www.jagobd.com/&Origin=https://www.jagobd.com",
+    "headers": {
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+      "Referer": "https://www.jagobd.com/",
+      "Origin": "https://www.jagobd.com"
+    }
+  },
+  {
+    "name": "IEDCR LIVE",
+    "category": "TV",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2020/04/iedcr-up-189x170.webp",
+    "url": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/dhakalive-low.stream/playlist.m3u8?st=G4nH311GX88GQo5_-NEGcg&e=1798589665&n=68.220",
+    "raw_link": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/dhakalive-low.stream/playlist.m3u8?st=G4nH311GX88GQo5_-NEGcg&e=1798589665&n=68.220|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36&Referer=https://www.jagobd.com/&Origin=https://www.jagobd.com",
+    "headers": {
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+      "Referer": "https://www.jagobd.com/",
+      "Origin": "https://www.jagobd.com"
+    }
+  },
+  {
+    "name": "NEWS 21 BANGLA",
+    "category": "TV",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2024/11/news21-170x170.webp",
+    "url": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/news21bd.stream/playlist.m3u8?st=c_6ZET8EIISE9IabaVfONg&e=1798589665&n=68.220",
+    "raw_link": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/news21bd.stream/playlist.m3u8?st=c_6ZET8EIISE9IabaVfONg&e=1798589665&n=68.220|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36&Referer=https://www.jagobd.com/&Origin=https://www.jagobd.com",
+    "headers": {
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+      "Referer": "https://www.jagobd.com/",
+      "Origin": "https://www.jagobd.com"
+    }
+  },
+  {
+    "name": "TIMES24 TV",
+    "category": "TV",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2020/04/TIMES-24-TV-155x158.webp",
+    "url": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/times24tv.stream/playlist.m3u8?st=5A84qtAc8-G4sgd5fjnE_Q&e=1798589666&n=68.220",
+    "raw_link": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/times24tv.stream/playlist.m3u8?st=5A84qtAc8-G4sgd5fjnE_Q&e=1798589666&n=68.220|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36&Referer=https://www.jagobd.com/&Origin=https://www.jagobd.com",
+    "headers": {
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+      "Referer": "https://www.jagobd.com/",
+      "Origin": "https://www.jagobd.com"
+    }
+  },
+  {
+    "name": "Unmochon Television",
+    "category": "TV",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2026/01/unmochon-TV-web-170x170.webp",
+    "url": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/unmochon.stream/playlist.m3u8?st=wdqprt0otlhz_714kO9f6A&e=1798589666&n=68.220",
+    "raw_link": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/unmochon.stream/playlist.m3u8?st=wdqprt0otlhz_714kO9f6A&e=1798589666&n=68.220|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36&Referer=https://www.jagobd.com/&Origin=https://www.jagobd.com",
+    "headers": {
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+      "Referer": "https://www.jagobd.com/",
+      "Origin": "https://www.jagobd.com"
+    }
+  },
+  {
+    "name": "DIM",
+    "category": "TV",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2024/10/dim-170x170.webp",
+    "url": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/dimtv.stream/playlist.m3u8?st=nwnqeuOQjgtmusuBrB4zjg&e=1798589666&n=68.220",
+    "raw_link": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/dimtv.stream/playlist.m3u8?st=nwnqeuOQjgtmusuBrB4zjg&e=1798589666&n=68.220|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36&Referer=https://www.jagobd.com/&Origin=https://www.jagobd.com",
+    "headers": {
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+      "Referer": "https://www.jagobd.com/",
+      "Origin": "https://www.jagobd.com"
+    }
+  },
+  {
+    "name": "Salaam Channel",
+    "category": "TV",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2024/08/salaam-170x170.webp",
+    "url": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/salamtvuk1.stream/playlist.m3u8?st=ExAl_txgbQA1PUt2Xa9uXw&e=1798589666&n=68.220",
+    "raw_link": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/salamtvuk1.stream/playlist.m3u8?st=ExAl_txgbQA1PUt2Xa9uXw&e=1798589666&n=68.220|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36&Referer=https://www.jagobd.com/&Origin=https://www.jagobd.com",
+    "headers": {
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+      "Referer": "https://www.jagobd.com/",
+      "Origin": "https://www.jagobd.com"
+    }
+  },
+  {
+    "name": "ESA WEB TV",
+    "category": "TV",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2024/11/ESA_Patch_2022-170x170.webp",
+    "url": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/bartoman.stream/playlist.m3u8?st=pWs0hJt1BVRynmqjbVnpqA&e=1798589667&n=68.220",
+    "raw_link": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/bartoman.stream/playlist.m3u8?st=pWs0hJt1BVRynmqjbVnpqA&e=1798589667&n=68.220|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36&Referer=https://www.jagobd.com/&Origin=https://www.jagobd.com",
+    "headers": {
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+      "Referer": "https://www.jagobd.com/",
+      "Origin": "https://www.jagobd.com"
+    }
+  },
+  {
+    "name": "GREEN NEWS",
+    "category": "TV",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2024/12/gr-170x170.webp",
+    "url": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/musicbangla.stream/playlist.m3u8?st=AP4-DchB6OaXn7U64gbvbA&e=1798589667&n=68.220",
+    "raw_link": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/musicbangla.stream/playlist.m3u8?st=AP4-DchB6OaXn7U64gbvbA&e=1798589667&n=68.220|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36&Referer=https://www.jagobd.com/&Origin=https://www.jagobd.com",
+    "headers": {
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+      "Referer": "https://www.jagobd.com/",
+      "Origin": "https://www.jagobd.com"
+    }
+  },
+  {
+    "name": "VOA 52 Documentary",
+    "category": "TV",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2024/08/52doc-170x170.webp",
+    "url": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/voadoc.stream/playlist.m3u8?st=dPfE0zBME8HqQz-kJNgYuQ&e=1798589667&n=68.220",
+    "raw_link": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/voadoc.stream/playlist.m3u8?st=dPfE0zBME8HqQz-kJNgYuQ&e=1798589667&n=68.220|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36&Referer=https://www.jagobd.com/&Origin=https://www.jagobd.com",
+    "headers": {
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+      "Referer": "https://www.jagobd.com/",
+      "Origin": "https://www.jagobd.com"
+    }
+  },
+  {
+    "name": "BATV UK",
+    "category": "TV",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2024/08/IMG-20250127-WA0000-170x170.webp",
+    "url": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/batvuk.stream/playlist.m3u8?st=HICaaNL0BzRtG5AL1XXiIw&e=1798589667&n=68.220",
+    "raw_link": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/batvuk.stream/playlist.m3u8?st=HICaaNL0BzRtG5AL1XXiIw&e=1798589667&n=68.220|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36&Referer=https://www.jagobd.com/&Origin=https://www.jagobd.com",
+    "headers": {
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+      "Referer": "https://www.jagobd.com/",
+      "Origin": "https://www.jagobd.com"
+    }
+  },
+  {
+    "name": "Quran TV Bangla",
+    "category": "TV",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2025/05/Copilot_20250530_180323-170x170.webp",
+    "url": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/qurantvbangla.stream/playlist.m3u8?st=SmJb3odKFeoTz6BC4cNzGg&e=1798589668&n=68.220",
+    "raw_link": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/qurantvbangla.stream/playlist.m3u8?st=SmJb3odKFeoTz6BC4cNzGg&e=1798589668&n=68.220|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36&Referer=https://www.jagobd.com/&Origin=https://www.jagobd.com",
+    "headers": {
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+      "Referer": "https://www.jagobd.com/",
+      "Origin": "https://www.jagobd.com"
+    }
+  },
+  {
+    "name": "Islam Channel Uk",
+    "category": "TV",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2021/07/islamchannel-155x155.webp",
+    "url": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/islamchannel.stream/playlist.m3u8?st=FXBfClN9CUSH0K2imJthww&e=1798589668&n=68.220",
+    "raw_link": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/islamchannel.stream/playlist.m3u8?st=FXBfClN9CUSH0K2imJthww&e=1798589668&n=68.220|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36&Referer=https://www.jagobd.com/&Origin=https://www.jagobd.com",
+    "headers": {
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+      "Referer": "https://www.jagobd.com/",
+      "Origin": "https://www.jagobd.com"
+    }
+  },
+  {
+    "name": "BD-আমার বাংলা ২৪",
+    "category": "TV",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2026/04/amr-bangla--170x170.webp",
+    "url": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/citizentv.stream/playlist.m3u8?st=xHKx0HT7XcWYn6qjf7lFbg&e=1798589668&n=68.220",
+    "raw_link": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/citizentv.stream/playlist.m3u8?st=xHKx0HT7XcWYn6qjf7lFbg&e=1798589668&n=68.220|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36&Referer=https://www.jagobd.com/&Origin=https://www.jagobd.com",
+    "headers": {
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+      "Referer": "https://www.jagobd.com/",
+      "Origin": "https://www.jagobd.com"
+    }
+  },
+  {
+    "name": "Music Bangla",
+    "category": "TV",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2024/12/mb-170x170.webp",
+    "url": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/musicbangla2025.stream/playlist.m3u8?st=Pt4Qww7gbY-m2ZzRq2AXVQ&e=1798589668&n=68.220",
+    "raw_link": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/musicbangla2025.stream/playlist.m3u8?st=Pt4Qww7gbY-m2ZzRq2AXVQ&e=1798589668&n=68.220|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36&Referer=https://www.jagobd.com/&Origin=https://www.jagobd.com",
+    "headers": {
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+      "Referer": "https://www.jagobd.com/",
+      "Origin": "https://www.jagobd.com"
+    }
+  },
+  {
+    "name": "EP TV",
+    "category": "TV",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2026/03/EPTV-Logo-400x400-1-170x170.webp",
+    "url": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/eptv.stream/playlist.m3u8?st=NduIoWxZ9azHZwW35xGm3w&e=1798589669&n=68.220",
+    "raw_link": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/eptv.stream/playlist.m3u8?st=NduIoWxZ9azHZwW35xGm3w&e=1798589669&n=68.220|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36&Referer=https://www.jagobd.com/&Origin=https://www.jagobd.com",
+    "headers": {
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+      "Referer": "https://www.jagobd.com/",
+      "Origin": "https://www.jagobd.com"
+    }
+  },
+  {
+    "name": "Open TV",
+    "category": "TV",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2021/06/OPEN-TV-130x120.webp",
+    "url": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/boulive.stream/playlist.m3u8?st=jFFt8BWXhLzpnKqJ6lPfew&e=1798589669&n=68.220",
+    "raw_link": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/boulive.stream/playlist.m3u8?st=jFFt8BWXhLzpnKqJ6lPfew&e=1798589669&n=68.220|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36&Referer=https://www.jagobd.com/&Origin=https://www.jagobd.com",
+    "headers": {
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+      "Referer": "https://www.jagobd.com/",
+      "Origin": "https://www.jagobd.com"
+    }
+  },
+  {
+    "name": "RT Documentary",
+    "category": "TV",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2019/08/rtdocumentary-205x170.webp",
+    "url": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/rtdocumentary.stream/playlist.m3u8?st=JPBEpXMV5WkbsDStT4MriQ&e=1798589669&n=68.220",
+    "raw_link": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/rtdocumentary.stream/playlist.m3u8?st=JPBEpXMV5WkbsDStT4MriQ&e=1798589669&n=68.220|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36&Referer=https://www.jagobd.com/&Origin=https://www.jagobd.com",
+    "headers": {
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+      "Referer": "https://www.jagobd.com/",
+      "Origin": "https://www.jagobd.com"
+    }
+  },
+  {
+    "name": "Yamaha | Bangladesh",
+    "category": "TV",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2025/04/yamaha-170x170.webp",
+    "url": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/yamaha.stream/playlist.m3u8?st=p_kjNWEqXpwMGvymYukrTg&e=1798589669&n=68.220",
+    "raw_link": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/yamaha.stream/playlist.m3u8?st=p_kjNWEqXpwMGvymYukrTg&e=1798589669&n=68.220|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36&Referer=https://www.jagobd.com/&Origin=https://www.jagobd.com",
+    "headers": {
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+      "Referer": "https://www.jagobd.com/",
+      "Origin": "https://www.jagobd.com"
+    }
+  },
+  {
+    "name": "UN WEB TV",
+    "category": "TV",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2025/01/UNTV-170x170.webp",
+    "url": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/untv.stream/playlist.m3u8?st=L1nJ3QU_CRVB9mdjRSiX1g&e=1798589669&n=68.220",
+    "raw_link": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/untv.stream/playlist.m3u8?st=L1nJ3QU_CRVB9mdjRSiX1g&e=1798589669&n=68.220|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36&Referer=https://www.jagobd.com/&Origin=https://www.jagobd.com",
+    "headers": {
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+      "Referer": "https://www.jagobd.com/",
+      "Origin": "https://www.jagobd.com"
+    }
+  },
+  {
+    "name": "Noborup TV",
+    "category": "TV",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2025/12/n-170x170.webp",
+    "url": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/noboruptv.stream/playlist.m3u8?st=3xrlV2YdtCrX3vATHM06cg&e=1798589670&n=68.220",
+    "raw_link": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/noboruptv.stream/playlist.m3u8?st=3xrlV2YdtCrX3vATHM06cg&e=1798589670&n=68.220|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36&Referer=https://www.jagobd.com/&Origin=https://www.jagobd.com",
+    "headers": {
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+      "Referer": "https://www.jagobd.com/",
+      "Origin": "https://www.jagobd.com"
+    }
+  },
+  {
+    "name": "Nongor TV",
+    "category": "TV",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2020/11/Nogar-tv-155x155.webp",
+    "url": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/nongortv.stream/playlist.m3u8?st=MbERyX1dun-r1ggFiw2gzw&e=1798589670&n=68.220",
+    "raw_link": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/nongortv.stream/playlist.m3u8?st=MbERyX1dun-r1ggFiw2gzw&e=1798589670&n=68.220|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36&Referer=https://www.jagobd.com/&Origin=https://www.jagobd.com",
+    "headers": {
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+      "Referer": "https://www.jagobd.com/",
+      "Origin": "https://www.jagobd.com"
+    }
+  },
+  {
+    "name": "JaTV",
+    "category": "TV",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2026/05/jatv-170x170.webp",
+    "url": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/jtvbd12.stream/playlist.m3u8?st=VWYDoKDA18feRzEvl8hqrA&e=1798589670&n=68.220",
+    "raw_link": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/jtvbd12.stream/playlist.m3u8?st=VWYDoKDA18feRzEvl8hqrA&e=1798589670&n=68.220|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36&Referer=https://www.jagobd.com/&Origin=https://www.jagobd.com",
+    "headers": {
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+      "Referer": "https://www.jagobd.com/",
+      "Origin": "https://www.jagobd.com"
+    }
+  },
+  {
+    "name": "Bangla TV Europe",
+    "category": "TV",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2024/08/banglatv-uk-170x170.webp",
+    "url": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/banglatvuk.stream/playlist.m3u8?st=WtjowpG6XbocGkd_V2wEVQ&e=1798589670&n=68.220",
+    "raw_link": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/banglatvuk.stream/playlist.m3u8?st=WtjowpG6XbocGkd_V2wEVQ&e=1798589670&n=68.220|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36&Referer=https://www.jagobd.com/&Origin=https://www.jagobd.com",
+    "headers": {
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+      "Referer": "https://www.jagobd.com/",
+      "Origin": "https://www.jagobd.com"
+    }
+  },
+  {
+    "name": "Banglar kontho 24",
+    "category": "TV",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2026/06/banglar-kantho-260x167.webp",
+    "url": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/banglarkontho.stream/playlist.m3u8?st=RuxVKbmBBpRZSZplFY6ahw&e=1798589671&n=68.220",
+    "raw_link": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/banglarkontho.stream/playlist.m3u8?st=RuxVKbmBBpRZSZplFY6ahw&e=1798589671&n=68.220|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36&Referer=https://www.jagobd.com/&Origin=https://www.jagobd.com",
+    "headers": {
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+      "Referer": "https://www.jagobd.com/",
+      "Origin": "https://www.jagobd.com"
+    }
+  },
+  {
+    "name": "Rajdhani TV",
+    "category": "TV",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2024/08/rajdhani-170x170.webp",
+    "url": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/rajdhanitv.stream/playlist.m3u8?st=QURKRLzmyoz2rEnSUy9raw&e=1798589671&n=68.220",
+    "raw_link": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/rajdhanitv.stream/playlist.m3u8?st=QURKRLzmyoz2rEnSUy9raw&e=1798589671&n=68.220|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36&Referer=https://www.jagobd.com/&Origin=https://www.jagobd.com",
+    "headers": {
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+      "Referer": "https://www.jagobd.com/",
+      "Origin": "https://www.jagobd.com"
+    }
+  },
+  {
+    "name": "IPTV- Madhupur News 24",
+    "category": "TV",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2026/05/Madhupur-News24-170x170.webp",
+    "url": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/modhupurnews.stream/playlist.m3u8?st=zdghEXj8aAa8yTwZcBVaPg&e=1798589672&n=68.220",
+    "raw_link": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/modhupurnews.stream/playlist.m3u8?st=zdghEXj8aAa8yTwZcBVaPg&e=1798589672&n=68.220|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36&Referer=https://www.jagobd.com/&Origin=https://www.jagobd.com",
+    "headers": {
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+      "Referer": "https://www.jagobd.com/",
+      "Origin": "https://www.jagobd.com"
+    }
+  },
+  {
+    "name": "IN-Channel Vision",
+    "category": "TV",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2024/10/channelvision-170x170.webp",
+    "url": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/channelvision.stream/playlist.m3u8?st=yR02Crqo21aNE0bNckOkww&e=1798589672&n=68.220",
+    "raw_link": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/channelvision.stream/playlist.m3u8?st=yR02Crqo21aNE0bNckOkww&e=1798589672&n=68.220|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36&Referer=https://www.jagobd.com/&Origin=https://www.jagobd.com",
+    "headers": {
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+      "Referer": "https://www.jagobd.com/",
+      "Origin": "https://www.jagobd.com"
+    }
+  },
+  {
+    "name": "Vision HD",
+    "category": "TV",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2025/03/visionhd-170x170.webp",
+    "url": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/visionhd.stream/playlist.m3u8?st=unKrqV0n2tKDBbKsvU2UeQ&e=1798589672&n=68.220",
+    "raw_link": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/visionhd.stream/playlist.m3u8?st=unKrqV0n2tKDBbKsvU2UeQ&e=1798589672&n=68.220|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36&Referer=https://www.jagobd.com/&Origin=https://www.jagobd.com",
+    "headers": {
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+      "Referer": "https://www.jagobd.com/",
+      "Origin": "https://www.jagobd.com"
+    }
+  },
+  {
+    "name": "Vokta TV",
+    "category": "TV",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2024/10/Vokta-TV-170x170.webp",
+    "url": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/voktatv.stream/playlist.m3u8?st=UexN5DDPtzHlrnwj8KSETQ&e=1798589672&n=68.220",
+    "raw_link": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/voktatv.stream/playlist.m3u8?st=UexN5DDPtzHlrnwj8KSETQ&e=1798589672&n=68.220|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36&Referer=https://www.jagobd.com/&Origin=https://www.jagobd.com",
+    "headers": {
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+      "Referer": "https://www.jagobd.com/",
+      "Origin": "https://www.jagobd.com"
+    }
+  },
+  {
+    "name": "IN – Rana Cable Music",
+    "category": "TV",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2026/10/ranacablemusic-170x170.webp",
+    "url": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/ranacablemusic.stream/playlist.m3u8?st=WBXcE7RkIo9pGGZ0k409Uw&e=1798589673&n=68.220",
+    "raw_link": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/ranacablemusic.stream/playlist.m3u8?st=WBXcE7RkIo9pGGZ0k409Uw&e=1798589673&n=68.220|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36&Referer=https://www.jagobd.com/&Origin=https://www.jagobd.com",
+    "headers": {
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+      "Referer": "https://www.jagobd.com/",
+      "Origin": "https://www.jagobd.com"
+    }
+  },
+  {
+    "name": "IN – Rana Cable TV",
+    "category": "TV",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2026/09/ranacabletv-170x170.webp",
+    "url": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/ranacabletv.stream/playlist.m3u8?st=FkWsARJSNPzjFVCmoK0fMA&e=1798589673&n=68.220",
+    "raw_link": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/ranacabletv.stream/playlist.m3u8?st=FkWsARJSNPzjFVCmoK0fMA&e=1798589673&n=68.220|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36&Referer=https://www.jagobd.com/&Origin=https://www.jagobd.com",
+    "headers": {
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+      "Referer": "https://www.jagobd.com/",
+      "Origin": "https://www.jagobd.com"
+    }
+  },
+  {
+    "name": "IN – Bprimebangla",
+    "category": "TV",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2026/09/Bprimebangla-170x170.webp",
+    "url": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/Bprimebangla.stream/playlist.m3u8?st=xdutjnQEgKxEawuBDQ_bgg&e=1798589673&n=68.220",
+    "raw_link": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/Bprimebangla.stream/playlist.m3u8?st=xdutjnQEgKxEawuBDQ_bgg&e=1798589673&n=68.220|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36&Referer=https://www.jagobd.com/&Origin=https://www.jagobd.com",
+    "headers": {
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+      "Referer": "https://www.jagobd.com/",
+      "Origin": "https://www.jagobd.com"
+    }
+  },
+  {
+    "name": "IPTV Channel Z",
+    "category": "TV",
+    "logo": "https://www.jagobd.com/wp-content/uploads/2026/09/chzbd-170x170.webp",
+    "url": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/channelzbd.stream/playlist.m3u8?st=BFSRAaKEg_jirBJr60aW2g&e=1798589673&n=68.220",
+    "raw_link": "https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/channelzbd.stream/playlist.m3u8?st=BFSRAaKEg_jirBJr60aW2g&e=1798589673&n=68.220|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36&Referer=https://www.jagobd.com/&Origin=https://www.jagobd.com",
     "headers": {
       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
       "Referer": "https://www.jagobd.com/",
